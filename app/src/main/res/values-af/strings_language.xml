@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Language menu + labels -->
+    <string name="menu_language">Taal</string>
+    <string name="language_system">Gebruik toestel se taal</string>
+    <string name="language_updated">Taal opgedateer</string>
+
+    <!-- Currency converter summary lines -->
+    <string name="text_1_from_1_00_to">1 %1$s = 1,00 %2$s</string>
+    <string name="text_1_from_formatamount_perunit_to">1 %1$s = %2$s %3$s</string>
+
+    <!-- Toast messages -->
+    <string name="toast_conversion_failed">Omskakeling het misluk</string>
+    <string name="toast_plan_trip_destination_missing">Bestemming vir reis ontbreek</string>
+    <string name="toast_you_must_be_signed_in">Jy moet aangemeld wees</string>
+    <string name="toast_added_to_checklist">By kontrolelys gevoeg</string>
+    <string name="toast_failed_e_message">Misluk: %1$s</string>
+</resources>

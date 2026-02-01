@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <!-- Top Image -->
+
+    <!-- Bottom White Card Section -->
+
+    <ImageView
+        android:id="@+id/onboardingImage"
+        android:layout_width="422dp"
+        android:layout_height="582dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/onboarding_image3"
+        app:layout_constraintBottom_toTopOf="@id/onboardingContent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_percent="0.55"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <LinearLayout
+        android:id="@+id/onboardingContent"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:orientation="vertical"
+        android:padding="0dp"
+        android:background="@color/white"
+        app:layout_constraintTop_toBottomOf="@id/onboardingImage"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="40dp"/>
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/onboardingTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginBottom="8dp"
+            android:layout_gravity="center_horizontal"
+            android:fontFamily="@font/batangas"
+            android:text="@string/budget_and_n_offline_tools"
+            android:textColor="@android:color/black"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:lineSpacingExtra="-8dp"
+            android:layout_marginTop="8dp"/>
+
+        <!-- Subtitle -->
+        <TextView
+            android:id="@+id/onboardingSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:fontFamily="@font/poppins"
+            android:text="@string/track_spending_and_explore_even_n_without_wi_fi"
+            android:textAlignment="textEnd"
+            android:layout_marginLeft="75dp"
+            android:lineSpacingExtra="-5dp"
+            android:textColor="@android:color/black"
+            android:textSize="14sp" />
+
+        <!-- Page Indicators -->
+        <LinearLayout
+            android:id="@+id/pageIndicatorLayout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="20dp"
+            android:layout_gravity="center_horizontal">
+
+            <ImageView
+                android:layout_width="10dp"
+                android:layout_height="10dp"
+                android:layout_margin="4dp"
+                android:background="@drawable/slideshow_inactive"/>
+
+            <ImageView
+                android:layout_width="10dp"
+                android:layout_height="10dp"
+                android:layout_margin="4dp"
+                android:background="@drawable/slideshow_inactive"/>
+
+            <ImageView
+                android:layout_width="10dp"
+                android:layout_height="10dp"
+                android:layout_margin="4dp"
+                android:background="@drawable/slideshow_active"/>
+        </LinearLayout>
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="24dp" />
+
+        <!-- Next Button-->
+        <ImageButton
+            android:id="@+id/btnNext"
+            android:layout_width="35dp"
+            android:layout_height="35dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/skip_arrow_blue"
+            android:scaleType="fitCenter"
+            android:layout_gravity="center"
+            android:contentDescription="@string/skipbutton"
+            app:tint="@null" />
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="8dp" />
+
+        <TextView
+            android:id="@+id/btnSkip"
+            android:layout_width="wrap_content"
+            android:layout_height="20dp"
+            android:layout_gravity="center"
+            android:fontFamily="@font/poppins_semibold"
+            android:gravity="start"
+            android:textColor="@android:color/black"
+            android:textSize="12sp"
+            android:text="@string/skip_text"/>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

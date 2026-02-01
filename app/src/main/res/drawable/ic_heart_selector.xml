@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Selected (favorited) -->
+    <item
+        android:state_selected="true"
+        android:drawable="@drawable/heart_filled" />
+
+    <!-- Optional: if you ever use 'checked' instead of 'selected' -->
+    <item
+        android:state_checked="true"
+        android:drawable="@drawable/heart_filled" />
+
+    <!-- Default (not favorited) -->
+    <item android:drawable="@drawable/heart_selector" />
+</selector>

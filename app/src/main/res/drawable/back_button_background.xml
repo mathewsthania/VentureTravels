@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+
+    <!-- Circle color -->
+    <solid android:color="#FF528F" /> <!-- Light pink -->
+
+    <!-- Optional: set size if you want a fixed circle -->
+    <size
+        android:width="60dp"
+        android:height="60dp" />
+
+</shape>

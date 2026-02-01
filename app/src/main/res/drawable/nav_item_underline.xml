@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Checked state -->
+    <item android:state_checked="true">
+        <layer-list>
+            <!-- Keep transparent background -->
+            <item android:drawable="@android:color/transparent" />
+            <!-- Pink underline only -->
+            <item
+                android:gravity="bottom|center_horizontal"
+                android:width="24dp"
+                android:height="2dp"
+                android:drawable="@drawable/nav_underline_shape"/>
+        </layer-list>
+    </item>
+
+    <!-- Default (not checked) -->
+    <item android:drawable="@android:color/transparent" />
+</selector>

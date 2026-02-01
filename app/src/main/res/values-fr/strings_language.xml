@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Language menu + labels -->
+    <string name="menu_language">Langue</string>
+    <string name="language_system">Utiliser la langue de l’appareil</string>
+    <string name="language_updated">Langue mise à jour</string>
+
+    <!-- Currency converter summary lines (keep placeholders!) -->
+    <string name="text_1_from_1_00_to">1 %1$s = 1,00 %2$s</string>
+    <string name="text_1_from_formatamount_perunit_to">1 %1$s = %2$s %3$s</string>
+
+    <!-- Toast messages -->
+    <string name="toast_conversion_failed">Échec de la conversion</string>
+    <string name="toast_plan_trip_destination_missing">Destination du voyage manquante</string>
+    <string name="toast_you_must_be_signed_in">Vous devez être connecté</string>
+    <string name="toast_added_to_checklist">Ajouté à la liste</string>
+    <string name="toast_failed_e_message">Échec : %1$s</string>
+</resources>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center_horizontal"
+    android:background="@drawable/add_item_dialog_background"
+    android:orientation="vertical"
+    android:padding="16dp" >
+
+        <!-- Dialog box -->
+        <LinearLayout
+            android:id="@+id/dialogContainer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/pink_dialog_background"
+            android:elevation="4dp"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingHorizontal="24dp"
+            android:paddingTop="40dp"
+            android:paddingBottom="20dp">
+
+            <!-- Title -->
+            <TextView
+                android:id="@+id/titleAddItem"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/batangas"
+                android:text="@string/add_itinerary_item"
+                android:textColor="@color/black"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/timeInput"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/search_background_map"
+                android:fontFamily="@font/poppins"
+                android:hint="@string/enter_time_e_g_09_00"
+                android:paddingHorizontal="14dp"
+                android:textColor="@color/black"
+                android:textSize="14sp" />
+
+            <!-- Destination Input -->
+            <EditText
+                android:id="@+id/activityInput"
+                android:layout_width="280dp"
+                android:layout_height="46dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/search_background_map"
+                android:fontFamily="@font/poppins"
+                android:hint="@string/enter_activity_e_g_breakfast_at_cafe_roma"
+                android:paddingHorizontal="14dp"
+                android:textColor="@color/black"
+                android:textSize="14sp" />
+
+            <!-- Confirm button -->
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnConfirmTrip"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/yes_cancel_button_background"
+                android:fontFamily="@font/poppins_semibold"
+                android:text="@string/confirm"
+                android:textAllCaps="false"
+                android:textColor="@color/pink" />
+        </LinearLayout>
+
+        <!-- Plus Icon overlay -->
+        <ImageView
+            android:id="@+id/plusIcon"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:layout_gravity="top|center_horizontal"
+            android:layout_marginTop="-32dp"
+            android:contentDescription="@string/add_trip"
+            android:elevation="10dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/plus_icon" />
+    </FrameLayout>

@@ -1,0 +1,47 @@
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="211dp"
+    android:layout_height="143dp"
+    android:layout_margin="8dp"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:elevation="6dp"
+    android:foreground="?attr/selectableItemBackground"
+    app:cardCornerRadius="16dp">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <!-- Destination Image -->
+        <ImageView
+            android:id="@+id/tripImage"
+            android:layout_width="211dp"
+            android:layout_height="match_parent"
+            android:adjustViewBounds="true"
+            android:background="@drawable/paris_itemtrip"
+            android:contentDescription="@string/trip_image"
+            android:scaleType="centerCrop" />
+
+        <!-- Destination Name Label (floating pill on image) -->
+
+        <TextView
+            android:id="@+id/tripName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal|bottom"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/white_label_background"
+            android:fontFamily="@font/poppins_light"
+            android:paddingStart="16dp"
+            android:paddingTop="6dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="6dp"
+            android:text="@string/paris_france"
+            android:textColor="@color/black"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+    </FrameLayout>
+
+</androidx.cardview.widget.CardView>
+

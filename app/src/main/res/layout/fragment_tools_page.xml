@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".fragments.Tools.ToolsPageFragment">
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="45dp"/>
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="57dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/textView11"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="@string/tools"
+            android:fontFamily="@font/batangas"
+            android:textColor="@color/black"
+            android:textSize="45sp" />
+    </LinearLayout>
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="40dp"/>
+
+    <!-- Row 1: Weather / Currency -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:gravity="center"
+        android:layout_height="180dp"
+        android:orientation="horizontal">
+
+        <!-- WEATHER -->
+        <LinearLayout
+            android:id="@+id/cardWeather"
+            android:layout_width="155dp"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:background="@drawable/tools_yellowblock"
+            android:clickable="true"
+            android:focusable="true">
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="25dp" />
+
+            <ImageView
+                android:layout_width="85dp"
+                android:layout_height="85dp"
+                android:layout_gravity="center"
+                android:src="@drawable/tools_weathericon" />
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="12dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:lineSpacingExtra="-8dp"
+                android:layout_marginLeft="18dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="@string/weather_forecast"
+                android:textColor="@color/white"
+                android:textSize="16sp" />
+        </LinearLayout>
+
+        <Space
+            android:layout_width="30dp"
+            android:layout_height="match_parent" />
+
+        <!-- CURRENCY -->
+        <LinearLayout
+            android:id="@+id/cardCurrency"
+            android:layout_width="155dp"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:background="@drawable/tools_orangeblock"
+            android:clickable="true"
+            android:focusable="true">
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="34dp" />
+
+            <ImageView
+                android:layout_width="65dp"
+                android:layout_height="65dp"
+                android:layout_gravity="center"
+                android:src="@drawable/currency_converter_icon" />
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="22dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:lineSpacingExtra="-8dp"
+                android:layout_marginLeft="18dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="@string/currency_converter"
+                android:textColor="@color/white"
+                android:textSize="16sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="40dp" />
+
+    <!-- Row 2: Checklist / Offline -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:gravity="center"
+        android:layout_height="180dp"
+        android:orientation="horizontal">
+
+        <!-- CHECKLIST -->
+        <LinearLayout
+            android:id="@+id/cardChecklist"
+            android:layout_width="155dp"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:background="@drawable/tools_pinkblock"
+            android:clickable="true"
+            android:focusable="true">
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="30dp" />
+
+            <ImageView
+                android:layout_width="75dp"
+                android:layout_height="75dp"
+                android:layout_gravity="center"
+                android:src="@drawable/checklist_icon" />
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="14dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="-8dp"
+                android:layout_marginLeft="20dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="@string/packing_nchecklist"
+                android:textColor="@color/white"
+                android:textSize="16sp" />
+        </LinearLayout>
+
+        <Space
+            android:layout_width="30dp"
+            android:layout_height="match_parent" />
+
+        <!-- OFFLINE MAPS -->
+        <LinearLayout
+            android:id="@+id/cardOffline"
+            android:layout_width="155dp"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:background="@drawable/tools_blueblock"
+            android:clickable="true"
+            android:focusable="true">
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="32dp" />
+
+            <ImageView
+                android:layout_width="65dp"
+                android:layout_height="65dp"
+                android:layout_gravity="center"
+                android:src="@drawable/offline_maps_icon" />
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="18dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="-8dp"
+                android:layout_marginLeft="18dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="@string/offline_nmaps"
+                android:textColor="@color/white"
+                android:textSize="16sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="40dp" />
+
+    <!-- Row 3: Saved -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="180dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <!-- SAVED -->
+        <LinearLayout
+            android:id="@+id/cardSaved"
+            android:layout_width="155dp"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:background="@drawable/tools_purpleblock"
+            android:clickable="true"
+            android:focusable="true">
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="26dp" />
+
+            <ImageView
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:layout_gravity="center"
+                android:src="@drawable/saved_trips_icon" />
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="14dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="-8dp"
+                android:layout_marginLeft="20dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="@string/saved_trips_n_places"
+                android:textColor="@color/white"
+                android:textSize="16sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>

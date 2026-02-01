@@ -1,0 +1,451 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VentureTravels</string>
+
+    <!-- Content descriptions / icons -->
+    <string name="weather_icon">Isithonjana sesimo sezulu</string>
+    <string name="place_image">Isithombe sendawo</string>
+    <string name="search_icon">Sesha</string>
+    <string name="cd_search_icon">Sesha</string>
+
+    <!-- Onboarding -->
+    <string name="skip_text"><u>yeqa</u></string>
+    <string name="profile_username"><u>@johndoe</u></string>
+
+    <!-- Date selection / planning -->
+    <string name="select_start_date">Khetha usuku lokuqubuka</string>
+    <string name="select_end_date">Khetha usuku lokuphela</string>
+    <string name="start_planning">Qala ukuhlela</string>
+
+    <!-- Favourites -->
+    <string name="favorite">Engeza kokuthandwayo</string>
+
+    <!-- Dashboard cards -->
+    <string name="cd_weather">Isimo sezulu</string>
+    <string name="cd_currency_converter">Uguquli lwemali</string>
+    <string name="cd_checklist">Uhlu lokupaka</string>
+    <string name="cd_itinerary">Uhlelo lohambo</string>
+    <string name="cd_offline_maps">Amabalazwe angaxhunyiwe</string>
+
+    <!-- General actions -->
+    <string name="add">Engeza</string>
+    <string name="save">Londoloza</string>
+    <string name="delete">Susa</string>
+
+    <!-- Checklist -->
+    <string name="packing_checklist_title">Uhlu lokupaka</string>
+    <string name="add_new">Engeza okusha</string>
+    <string name="ai_essentials">Izinto eziyisisekelo ze-AI</string>
+    <string name="hint_new_item">Into entsha (isb. Ibhulashi lamazinyo)</string>
+    <string name="add_item_to">Engeza into ku “%1$s”</string>
+    <string name="enter_an_item">Faka into</string>
+    <string name="item">Into</string>
+    <string name="category">Isigaba</string>
+    <string name="edit_checklist_item">Hlela into ohlwini</string>
+    <string name="both_required">Kudingeka womabili amasimu</string>
+    <string name="delete_item">Susa into</string>
+    <string name="remove_item_from_checklist">Susa “%1$s” ohlwini lokupaka?</string>
+
+    <!-- Sample / preview text -->
+    <string name="sample_category">Izinto ezisemqoka esikhumulweni sezindiza</string>
+    <string name="ai_item_sample_name">I-sunscreen SPF50</string>
+    <string name="ai_item_sample_reason">Ukuvikela ilanga uma uphumile ngaphandle.</string>
+
+    <!-- Misc / template -->
+    <string name="hello_blank_fragment">Sawubona fragment engenalutho</string>
+    <string name="em_dash">&#8212;</string>
+
+    <!-- Home / Explore -->
+    <string name="home_explore_title">Hlola</string>
+    <string name="home_welcome_back_prefix">Siyakwamukela emuva,</string>
+    <string name="home_search_hint">Sesha izindawo, isb. iParis noma i-pizza eRome</string>
+    <string name="home_quick_access">Ukufinyelela okusheshayo</string>
+    <string name="home_weather">Isimo sezulu</string>
+    <string name="home_converter">Uguquli</string>
+    <string name="home_checklist">Uhlu lokupaka</string>
+    <string name="home_itinerary">Uhlelo lohambo</string>
+    <string name="home_offline">Okungaxhunyiwe</string>
+    <string name="home_saved_trips">Uhambo olugcinwe</string>
+    <string name="home_see_all">Buka konke</string>
+    <string name="home_no_saved_trips">Awekho uhambo olugcinwe okwamanje :(</string>
+    <string name="home_ai_picks_header">Okukhethwe yi-AI</string>
+    <string name="home_no_suggestions_yet">Awekho amaphakanyiswa okwamanje.</string>
+
+    <!-- Extras added during patch resolution -->
+    <string name="textview">I-TextView</string>
+    <string name="add_activity">+ Engeza umsebenzi</string>
+    <string name="placeholder">Isibambi sendawo</string>
+    <string name="day_1_sunday_1_june">Usuku 1   --&gt;  ISONTO, 1 JUNE</string>
+
+    <!-- === Missing keys added for i18n sweep === -->
+    <string name="sign_in_with_google">Ngena nge-Google</string>
+    <string name="sign_in_with_facebook">Ngena nge-Facebook</string>
+    <string name="sign_in_with_github">Ngena nge-GitHub</string>
+
+    <string name="app_logo">Ilogo ye-app</string>
+
+    <string name="explore_the_world_nyour_way">Hlola umhlaba ngendlela yakho</string>
+    <string name="explore_now">Qala ukuhlola</string>
+
+    <!-- Dialog: Add itinerary item -->
+    <string name="add_itinerary_item">Engeza into ohlelweni lohambo</string>
+    <string name="enter_time_e_g_09_00">Faka isikhathi (isb. 09:00)</string>
+    <string name="enter_activity_e_g_breakfast_at_cafe_roma">
+        Faka umsebenzi (isb. Isidlo sasekuseni e-Café Roma)
+    </string>
+    <string name="confirm">Qinisekisa</string>
+
+    <!-- Add trip dialog -->
+    <string name="add_trip">Engeza uhambo</string>
+    <string name="e_g_london_hawaii_fiji">isb. iLondon, iHawaii, iFiji</string>
+    <string name="dates_optional">Izinsuku (ozikhethelayo)</string>
+    <string name="start_date">Usuku lokuqubuka</string>
+    <string name="end_date">Usuku lokuphela</string>
+
+    <!-- Case-mismatch safeguard -->
+    <string name="textView">I-TextView</string> <!-- keep for layouts referencing @string/textView -->
+
+    <!-- === Missing dialog/action keys === -->
+    <string name="change_password">Shintsha iphasiwedi</string>
+    <string name="close_dialog">Vala iwindi</string>
+    <string name="current_password">Iphasiwedi yamanje</string>
+    <string name="new_password">Iphasiwedi entsha</string>
+    <string name="confirm_password">Qinisekisa iphasiwedi</string>
+
+    <string name="change_profile_picture">Shintsha isithombe sephrofayela</string>
+    <string name="take_a_picture">Thatha isithombe</string>
+    <string name="select_from_gallery">Khetha kugalari</string>
+
+    <string name="are_you_sure_you_would_like_to_delete_this_day_from_your_planner">
+        Uqinisekile ufuna ukususa lolu suku kuhlelo lwakho?
+    </string>
+    <string name="are_you_sure_you_would_like_to_delete_this_downloaded_map">
+        Uqinisekile ufuna ukususa le mephu elandiwe?
+    </string>
+
+    <string name="yes">Yebo</string>
+    <string name="cancel">Khansela</string>
+
+    <string name="set_a_budget">Misela ibhajethi</string>
+    <string name="e_g_r500">isb. R500</string>
+
+    <string name="filter">Hlunga</string>
+
+    <string name="set_a_rating">Misela isilinganiso</string>
+    <string name="e_g_4_0">isb. 4.0</string>
+
+    <!-- === Missing keys (Activities, Converter, etc.) === -->
+    <string name="sort">Hlela</string>
+    <string name="activities">Imisebenzi</string>
+    <string name="explore_the_coolest_activities_in">Hlola imisebenzi emnandi e</string>
+    <string name="paris">Paris</string>
+    <string name="top_activities">Imisebenzi ephambili</string>
+    <string name="fun_things_to_do_around_town">Izinto ezijabulisayo ongazenza edolobheni</string>
+    <string name="see_all">Buka konke</string>
+    <string name="no_activities_found">Ayikho imisebenzi etholakele</string>
+
+    <string name="add_to_checklist">Engeza ohlwini lokupaka</string>
+    <string name="e_g_toiletries_clothing">isb. izinto zokugeza, izingubo</string>
+    <string name="e_g_neck_pillow_hairbrush">isb. isikhwama sentamo, ibrashi yezinwele</string>
+
+    <string name="converter">Uguquli</string>
+    <string name="swap_currency">Shintshanisa imali</string>
+    <string name="zar">ZAR</string>
+    <string name="amount">Inani</string>
+    <string name="south_african_rand">IRandi yaseNingizimu Afrika</string>
+    <string name="to">ku</string>
+    <string name="gbp">GBP</string>
+    <string name="british_pound">IPhawundi laseBrithani</string>
+
+    <!-- === Missing keys (Converter, Dashboard, Maps) === -->
+    <string name="exchange_rate">Izinga lokushintshisana</string>
+    <string name="common_exchange_rates">Amazinga ajwayelekile wokushintshisana</string>
+    <string name="eur">EUR</string>
+    <string name="usd">USD</string>
+    <string name="jpy">JPY</string>
+
+    <string name="dashboard">Ideshibhodi</string>
+
+    <string name="day_planner">Uhlelo losuku</string>
+    <string name="plan_your_holiday_day_to_day">Hlela iholide lakho usuku nosuku</string>
+
+    <string name="size_of_selected_map_289_9_mb">Usayizi wemephu ekhethiwe: 289.9 MB</string>
+    <string name="download">Landa</string>
+    <string name="back">Emuva</string>
+    <string name="download_new_map">Landa imephu entsha</string>
+    <string name="search_city">Sesha idolobha</string>
+    <string name="search">Sesha</string>
+    <string name="recent_searches">Ukusesha kwakamuva</string>
+    <string name="table_mountain">Table Mountain</string>
+    <string name="cape_town">Cape Town</string>
+    <string name="france">France</string>
+
+    <!-- === Missing keys (Explore, Go Eat, Maps, Itinerary, Languages) === -->
+    <string name="new_york_ny">New York, NY</string>
+    <string name="united_states">United States</string>
+
+    <string name="explore">Hlola</string>
+    <string name="discover_places">Thola izindawo</string>
+    <string name="travel_tips">Amaqhinga okuhamba</string>
+    <string name="restaurants">Izindawo zokudlela</string>
+    <string name="attractions">Izindawo ezihehayo</string>
+    <string name="map">Imephu</string>
+
+    <string name="go_eat">Hamba uyodla</string>
+    <string name="can_t_miss_spots_to_dine_wine_and_feast">
+        Izindawo ongafuni ukuziphuthelwa zokudla okuhle
+    </string>
+    <string name="places_to_visit">Izindawo ongazivakashela</string>
+    <string name="top_attractions_and_must_see_places">
+        Izindawo ezivelele nezimele ukuvakashelwa
+    </string>
+
+    <string name="the_best_places_to_eat_in">Izindawo ezihamba phambili zokudlela e</string>
+    <string name="no_restaurants_found">Azitholakalanga izindawo zokudlela</string>
+
+    <string name="itinerary">Uhlelo lohambo</string>
+    <string name="see_your_entire_trip_at_a_glance">
+        Bona konke uhambo lwakho ngokubuka okukodwa
+    </string>
+    <string name="no_trips_yet_tap_to_plan_one">
+        Awukakayiqalanga uhambo — cindezela ukuze uhlele
+    </string>
+
+    <string name="hello">Sawubona</string>
+    <string name="please_select_your_preferred_nlanguage">
+        Sicela ukhethe ulimi olukhethayo
+    </string>
+
+    <!-- === Missing keys (Languages, Offline maps, Onboarding, Place description) === -->
+    <string name="action_continue">Qhubeka</string>
+
+    <string name="offline_maps">Amabalazwe angaxhunyiwe</string>
+    <string name="search_for_places_and_get_driving_cycling_or_walking_without_an_internet_connection">
+        Sesha izindawo uthole imiyalelo yokushayela, ukuhamba ngebhayisikili noma ukuhamba ngezinyawo ngaphandle kwe-inthanethi
+    </string>
+
+    <!-- Onboarding (note: “_n_” indicates a line break \n in layouts) -->
+    <string name="discover_n_destinations">Thola\nizindawo zokuhamba</string>
+    <string name="find_hidden_gems_attractions_and_n_experiences_tailored_to_you">
+        Thola izindawo ezifihlekile, okuhehayo\nnolwazi oluhlelwe ngawe
+    </string>
+    <string name="smart_n_itineraries">Uhlelo lohambo\noluhlakaniphile</string>
+    <string name="plan_your_days_with_ai_powered_n_recommendations">
+        Hlela izinsuku zakho usebenzisa izincomo\ze-AI
+    </string>
+    <string name="budget_and_n_offline_tools">Ibhajethi\nnezinsiza ezingaxhunyiwe</string>
+    <string name="track_spending_and_explore_even_n_without_wi_fi">
+        Landela ukusetshenziswa kwemali futhi uhlole\nngisho ngaphandle kwe-Wi-Fi
+    </string>
+
+    <!-- Some layouts refer to this name specifically -->
+    <string name="skipbutton">Yeqa</string>
+
+    <!-- Place description (Louvre example) -->
+    <string name="louvre_museum">IMyuziyamu yaseLouvre</string>
+    <string name="text">Umbhalo</string>
+    <string name="overview">Uhlolojikelele</string>
+    <string name="highlights">Okugqamile</string>
+    <string name="hours">Amahora</string>
+    <string name="address">Ikheli</string>
+
+    <string name="the_louvre_museum_in_paris_is_the_world_s_largest_and_most_visited_art_museum_once_a_royal_palace_it_showcases_masterpieces_from_ancient_civilizations_to_the_19th_century_including_the_mona_lisa_and_venus_de_milo">
+        IMyuziyamu yaseLouvre eParis iyona myuziyamu yobuciko enkulu futhi evakashelwa kakhulu emhlabeni. Yayiyinqaba yamakhosi, manje ikhombisa imisebenzi yobuciko kusukela ezikhathini zasendulo kuze kube ngekhulu le-19, okuhlanganisa i-Mona Lisa ne-Venus de Milo.
+    </string>
+
+    <!-- Missing keys -->
+    <string name="phone">Ucingo</string>
+    <string name="reviews">Izibuyekezo</string>
+
+    <string name="the_best_places_to_visit_in">Izindawo ezihamba phambili ongazivakashela e</string>
+    <string name="no_attractions_found">Azitholakalanga izindawo ezihehayo</string>
+
+    <!-- Temporary static text to unblock build; later make it formatted -->
+    <string name="day_0_out_of_5">Usuku 0 kwezingu-5</string>
+
+    <string name="reminders">Izikhumbuzi</string>
+    <string name="e_g_call_hotel">isb. Shayela ihhotela</string>
+    <string name="share_itinerary">Yabelana ngohlelo lohambo</string>
+
+    <string name="create_itinerary">Dala uhlelo lohambo</string>
+    <string name="where_to">Uya kuphi?</string>
+    <string name="type_of_holiday">Uhlobo leholide</string>
+    <string name="budget">Ibhajethi</string>
+    <string name="e_g_r30_000">isb. R30,000</string>
+
+    <string name="interests">Izintshisekelo</string>
+    <string name="what_types_of_travel_do_you_like_nto_do">
+        Yiziphi izinhlobo zokuhamba ozithandayo?
+    </string>
+
+    <string name="profile">Iphrofayela</string>
+    <string name="profile_picture">Isithombe sephrofayela</string>
+    <string name="john_doe">John Doe</string>
+
+    <!-- === Profile & Saved Trips (missing keys) === -->
+    <string name="edit">Hlela</string>
+    <string name="name">Igama</string>
+    <string name="john">John</string>
+    <string name="surame">Isibongo</string>
+    <string name="doe">Doe</string>
+    <string name="email">I-imeyili</string>
+    <string name="johndoe_gmail_com">johndoe@gmail.com</string>
+    <string name="date_of_birth">Usuku lokuzalwa</string>
+    <string name="dd_mm_yyyy">DD/MM/YYYY</string>
+    <string name="phone_number">Inombolo yocingo</string>
+    <string name="sample_za_phone">+27 123 4567</string>
+    <string name="language">Ulimi</string>
+    <string name="notifications">Izaziso</string>
+    <string name="currency">Imali</string>
+    <string name="weather_units">Amayunithi wesimo sezulu</string>
+    <string name="logout">Phuma</string>
+    <string name="help">Usizo</string>
+
+    <string name="favourites">Okuthandwayo</string>
+
+    <!-- Saved Trips -->
+    <string name="your_favourite_destinations">Izindawo ozithandayo</string>
+    <string name="no_favourites_yet">Awekho okuthandwayo okwamanje</string>
+
+    <!-- Auth shared -->
+    <string name="start_your_ntravel_journey">Qala\nuhambo lwakho lokuhamba</string>
+    <string name="username">Igama lomsebenzisi</string>
+    <string name="password">Iphasiwedi</string>
+    <string name="forgot_password">Ukhohlwe iphasiwedi?</string>
+    <string name="sign_in">Ngena</string>
+    <string name="don_t_have_an_account">Awunayo i-akhawunti?</string>
+    <string name="sign_up">Bhalisa</string>
+    <string name="full_name">Igama eliphelele</string>
+    <string name="email_address">Ikheli le-imeyili</string>
+
+    <!-- Social auth captions -->
+    <string name="sign_up_with_google_or_github">
+        Bhalisa usebenzisa i-Google noma i-GitHub
+    </string>
+    <string name="sign_in_with_google_or_github">
+        Ngena usebenzisa i-Google noma i-GitHub
+    </string>
+
+    <!-- Tools -->
+    <string name="tools">Amathuluzi</string>
+    <string name="weather_forecast">Isibikezelo sezulu</string>
+
+    <!-- Tools / pages -->
+    <string name="currency_converter">Uguquli lwemali</string>
+    <string name="ai_itinerary">Uhlelo lohambo lwe-AI</string>
+    <string name="packing_nchecklist">Uhlu lokupaka</string>
+    <string name="offline_nmaps">Amabalazwe angaxhunyiwe</string>
+    <string name="saved_trips_n_places">Uhambo olugcinwe\nnezindawo</string>
+
+    <!-- Weather / forecast -->
+    <string name="day">Usuku</string>
+    <string name="weather">Isimo sezulu</string>
+    <string name="today">Namuhla</string>
+    <string name="cloudy">Kufiphele</string>
+    <string name="paris_france">Paris, France</string>
+    <string name="details">Imininingwane</string>
+    <string name="sunrise">Ukuphuma kwelanga</string>
+    <string name="precipitation">Imvula/ukunethezeka</string>
+    <string name="visibility">Ukubonakala</string>
+
+    <!-- Renamed from illegal keys -->
+    <string name="temp_17_c">17°C</string>
+    <string name="precip_5mm">5mm</string>
+    <string name="dist_12km">12km</string>
+    <string name="sunset_time_00_00">Ukushona kwelanga 00:00</string>
+
+    <!-- Weather details -->
+    <string name="clear_view">Ukubonakala kahle</string>
+    <string name="humidity">Umswakama</string>
+    <string name="percent_90">90%</string>
+    <string name="dew_point_is_12">I-dew point ingu-12°</string>
+
+    <!-- Favourites / Trips -->
+    <string name="your">Okho</string>
+    <string name="your_favourites">Okuthandwayo kwakho</string>
+    <string name="keep_track_of_the_spots_you_can_t_wait_to_visit">
+        Gcina umkhondo wezindawo ongakwazi ukuzilinda ukuvakashela
+    </string>
+    <string name="check_out_all_your_favourites_spots">
+        Bheka zonke izindawo ozithandayo
+    </string>
+    <string name="trip">Uhambo</string>
+    <string name="saved_restaurants">Izindawo zokudlela ezigciniwe</string>
+    <string name="saved_attractions">Izindawo ezihehayo ezigciniwe</string>
+    <string name="saved_activities">Imisebenzi ezigciniwe</string>
+
+    <!-- AI suggestion card -->
+    <string name="new_york_city">New York City</string>
+    <string name="bright_lights_buzzing_streets_and_endless_adventures">
+        Izibani ezikhanyayo, imigwaqo egcwele umsindo nohambo olungapheli
+    </string>
+    <string name="read_more">Funda okwengeziwe</string>
+
+    <!-- Checklist / items -->
+    <string name="item_name">Igama lento</string>
+    <string name="interest">Intshisekelo</string>
+
+    <!-- Weather list items -->
+    <string name="mon">uMsombuluko</string>
+    <string name="clear_sky">Isibhakabhaka sicacile</string>
+    <string name="time_09_00">09:00</string>
+    <string name="time_14_00">14:00</string>
+    <string name="temp_25_c">25°C</string>
+
+    <!-- Day plan example -->
+    <string name="breakfast_at_cafe_roma">Isidlo sasekuseni e-Café Roma</string>
+    <string name="near_hotel">Eduze nehhodela</string>
+
+    <!-- Itinerary card -->
+    <string name="dates_01_june_05_june">01 June – 05 June</string>
+
+    <!-- Language selector -->
+    <string name="english">isiNgisi</string>
+
+    <!-- Place cards -->
+    <string name="place_name">Igama lendawo</string>
+    <string name="short_description_of_the_venue_goes_here">
+        Incazelo emfushane yendawo ifakwa lapha
+    </string>
+    <string name="address_123_rue_something_paris">123 Rue Something, Paris</string>
+    <string name="short_description_from_ai_places">
+        Incazelo emfushane evela ku-AI Places
+    </string>
+    <string name="postcode_75001_paris_france">75001, Paris, France</string>
+
+    <!-- Heart / saved trips -->
+    <string name="plan_a_trip">Hlela uhambo</string>
+    <string name="guide">Umhlahlandlela</string>
+    <string name="trip_image">Isithombe sohambo</string>
+
+    <!-- Renamed from illegal names -->
+    <string name="date_01_june">01 June</string>
+    <string name="date_18_june">18 June</string>
+
+    <!-- Language menu + labels -->
+    <string name="menu_language">Ulimi</string>
+    <string name="language_system">Sebenzisa ulimi lwedivayisi</string>
+    <string name="language_english">isiNgisi</string>
+    <string name="language_afrikaans">i-Afrikaans</string>
+    <string name="language_french">isiFulentshi</string>
+    <string name="language_updated">Ulimi luguquliwe</string>
+
+    <!-- Currency converter summary lines (keep placeholders!) -->
+    <string name="text_1_from_1_00_to">1 %1$s = 1.00 %2$s</string>
+    <string name="text_1_from_formatamount_perunit_to">1 %1$s = %2$s %3$s</string>
+
+    <!-- Toast messages -->
+    <string name="toast_conversion_failed">Ukuguqulwa kwehlulekile</string>
+    <string name="toast_plan_trip_destination_missing">Ayikho indawo oya kuyoplanini</string>
+    <string name="toast_you_must_be_signed_in">Kufanele ungene ngemvume</string>
+    <string name="toast_added_to_checklist">Kufakiwe ohlwini lokupakisha</string>
+    <string name="toast_failed_e_message">Kwehlulekile: %1$s</string>
+
+    <string name="language_system_default">Okuzenzakalelayo kwesistimu</string>
+    <string name="language_zulu">isiZulu</string>
+    <string name="language_spanish">isiSpeyini</string>
+    <string name="language_italian">isi-Italian</string>
+    <string name="language_dutch">isiDatshi</string>
+
+
+</resources>

@@ -1,0 +1,399 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VentureTravels</string>
+
+    <!-- Content descriptions / icons -->
+    <string name="weather_icon">Weer-ikoon</string>
+    <string name="place_image">Plekbeeld</string>
+    <string name="search_icon">Soek</string>
+    <string name="cd_search_icon">Soek</string>
+
+    <!-- Onboarding -->
+    <string name="skip_text"><u>slaan oor</u></string>
+    <string name="profile_username"><u>@johndoe</u></string>
+
+    <!-- Date selection / planning -->
+    <string name="select_start_date">Kies begindatum</string>
+    <string name="select_end_date">Kies einddatum</string>
+    <string name="start_planning">Begin beplan</string>
+
+    <!-- Favourites -->
+    <string name="favorite">Voeg by gunstelinge</string>
+
+    <!-- Dashboard cards -->
+    <string name="cd_weather">Weer</string>
+    <string name="cd_currency_converter">Geldeenheid-omskakelaar</string>
+    <string name="cd_checklist">Kontrolelys</string>
+    <string name="cd_itinerary">Reisplan</string>
+    <string name="cd_offline_maps">Vanlyn kaarte</string>
+
+    <!-- General actions -->
+    <string name="add">Voeg by</string>
+    <string name="save">Stoor</string>
+    <string name="delete">Skrap</string>
+
+    <!-- Checklist -->
+    <string name="packing_checklist_title">Paklys</string>
+    <string name="add_new">Voeg nuut by</string>
+    <string name="ai_essentials">KI-noodsaaklikhede</string>
+    <string name="hint_new_item">Nuwe item (bv. Tandeborsel)</string>
+    <string name="add_item_to">Voeg item by “%1$s”</string>
+    <string name="enter_an_item">Voer ’n item in</string>
+    <string name="item">Item</string>
+    <string name="category">Kategorie</string>
+    <string name="edit_checklist_item">Wysig kontrolelysitem</string>
+    <string name="both_required">Albei velde benodig</string>
+    <string name="delete_item">Skrap item</string>
+    <string name="remove_item_from_checklist">Verwyder “%1$s” uit jou kontrolelys?</string>
+
+    <!-- Sample / preview text -->
+    <string name="sample_category">Lughawe-benodigdhede</string>
+    <string name="ai_item_sample_name">Sonskerm SPF50</string>
+    <string name="ai_item_sample_reason">UV-beskerming vir buitelugreise.</string>
+
+    <!-- Misc / template -->
+    <string name="hello_blank_fragment">Hallo leë fragment</string>
+    <string name="em_dash">&#8212;</string>
+
+    <!-- Home / Explore -->
+    <string name="home_explore_title">Verken</string>
+    <string name="home_welcome_back_prefix">Welkom terug,</string>
+    <string name="home_search_hint">Soek plekke, bv. Parys of pizza in Rome</string>
+    <string name="home_quick_access">Vinnige toegang</string>
+    <string name="home_weather">Weer</string>
+    <string name="home_converter">Omskakelaar</string>
+    <string name="home_checklist">Kontrolelys</string>
+    <string name="home_itinerary">Reisplan</string>
+    <string name="home_offline">Vanlyn</string>
+    <string name="home_saved_trips">Jou gestoorde reise</string>
+    <string name="home_see_all">Sien alles</string>
+    <string name="home_no_saved_trips">Nog geen gestoorde reise nie :(</string>
+    <string name="home_ai_picks_header">KI-keuses</string>
+    <string name="home_no_suggestions_yet">Nog geen voorstelle nie.</string>
+
+    <!-- Extras added during patch resolution -->
+    <string name="textview">Teks</string>
+    <string name="add_activity">+ Voeg aktiwiteit by</string>
+    <string name="placeholder">Plekhouer</string>
+    <string name="day_1_sunday_1_june">Dag 1   --&gt;  SONDAG, 1 JUNIE</string>
+
+    <!-- === Ontbrekende sleutels vir i18n === -->
+    <string name="sign_in_with_google">Meld aan met Google</string>
+    <string name="sign_in_with_facebook">Meld aan met Facebook</string>
+    <string name="sign_in_with_github">Meld aan met GitHub</string>
+
+    <string name="app_logo">Toep-logo</string>
+
+    <string name="explore_the_world_nyour_way">Verken die wêreld op jou manier</string>
+    <string name="explore_now">Verken nou</string>
+
+    <!-- Dialoog: Voeg reisplan-item by -->
+    <string name="add_itinerary_item">Voeg reisplan-item by</string>
+    <string name="enter_time_e_g_09_00">Voer tyd in (bv. 09:00)</string>
+    <string name="enter_activity_e_g_breakfast_at_cafe_roma">Voer aktiwiteit in (bv. Ontbyt by Café Roma)</string>
+    <string name="confirm">Bevestig</string>
+
+    <!-- Voeg reis by dialoog -->
+    <string name="add_trip">Voeg reis by</string>
+    <string name="e_g_london_hawaii_fiji">bv. Londen, Hawaii, Fiji</string>
+    <string name="dates_optional">Datums (opsioneel)</string>
+    <string name="start_date">Begindatum</string>
+    <string name="end_date">Einddatum</string>
+
+    <!-- Kas-ongelykheid vir uitleg -->
+    <string name="textView">Teks</string>
+
+    <!-- === Ontbrekende dialoog/aksie-sleutels === -->
+    <string name="change_password">Verander wagwoord</string>
+    <string name="close_dialog">Sluit dialoog</string>
+    <string name="current_password">Huidige wagwoord</string>
+    <string name="new_password">Nuwe wagwoord</string>
+    <string name="confirm_password">Bevestig wagwoord</string>
+
+    <string name="change_profile_picture">Verander profielprent</string>
+    <string name="take_a_picture">Neem ’n foto</string>
+    <string name="select_from_gallery">Kies uit galery</string>
+
+    <string name="are_you_sure_you_would_like_to_delete_this_day_from_your_planner">
+    Is jy seker jy wil hierdie dag uit jou beplanner verwyder?
+</string>
+    <string name="are_you_sure_you_would_like_to_delete_this_downloaded_map">
+    Is jy seker jy wil hierdie afgelaaide kaart verwyder?
+</string>
+
+    <string name="yes">Ja</string>
+    <string name="cancel">Kanselleer</string>
+
+    <string name="set_a_budget">Stel ’n begroting</string>
+    <string name="e_g_r500">bv. R500</string>
+
+    <string name="filter">Filter</string>
+
+    <string name="set_a_rating">Stel ’n gradering</string>
+    <string name="e_g_4_0">bv. 4.0</string>
+
+    <!-- === Ontbrekende sleutels === -->
+    <string name="sort">Sorteer</string>
+    <string name="activities">Aktiwiteite</string>
+    <string name="explore_the_coolest_activities_in">Verken die coolste aktiwiteite in</string>
+    <string name="paris">Parys</string>
+    <string name="top_activities">Top aktiwiteite</string>
+    <string name="fun_things_to_do_around_town">Lekker dinge om in die dorp te doen</string>
+    <string name="see_all">Sien alles</string>
+    <string name="no_activities_found">Geen aktiwiteite gevind nie</string>
+
+    <string name="add_to_checklist">Voeg by kontrolelys</string>
+    <string name="e_g_toiletries_clothing">bv. toiletware, klere</string>
+    <string name="e_g_neck_pillow_hairbrush">bv. nek-kussing, haarborsel</string>
+
+    <string name="converter">Omskakelaar</string>
+    <string name="swap_currency">Ruil geldeenhede</string>
+    <string name="zar">ZAR</string>
+    <string name="amount">Bedrag</string>
+    <string name="south_african_rand">Suid-Afrikaanse Rand</string>
+    <string name="to">na</string>
+    <string name="gbp">GBP</string>
+    <string name="british_pound">Britse pond</string>
+
+
+    <!-- === Ontbrekende sleutels (Omskakelaar, Paneelbord, Kaarte) === -->
+    <string name="exchange_rate">Wisselkoers</string>
+    <string name="common_exchange_rates">Algemene wisselkoerse</string>
+    <string name="eur">EUR</string>
+    <string name="usd">USD</string>
+    <string name="jpy">JPY</string>
+
+    <string name="dashboard">Paneelbord</string>
+
+    <string name="day_planner">Dagbeplanner</string>
+    <string name="plan_your_holiday_day_to_day">Beplan jou vakansie dag vir dag</string>
+
+    <string name="size_of_selected_map_289_9_mb">Grootte van geselekteerde kaart: 289,9 MB</string>
+    <string name="download">Laai af</string>
+    <string name="back">Terug</string>
+    <string name="download_new_map">Laai nuwe kaart af</string>
+    <string name="search_city">Soek stad</string>
+    <string name="search">Soek</string>
+    <string name="recent_searches">Onlangse soektogte</string>
+    <string name="table_mountain">Tafelberg</string>
+    <string name="cape_town">Kaapstad</string>
+    <string name="france">Frankryk</string>
+
+    <!-- === Ontbrekende sleutels (Verken, Gaan Eet, Kaarte, Reisplan, Tale) === -->
+    <string name="new_york_ny">New York, NY</string>
+    <string name="united_states">Verenigde State</string>
+
+    <string name="explore">Verken</string>
+    <string name="discover_places">Ontdek plekke</string>
+    <string name="travel_tips">Reiswenke</string>
+    <string name="restaurants">Restaurante</string>
+    <string name="attractions">Besienswaardighede</string>
+    <string name="map">Kaart</string>
+
+    <string name="go_eat">Gaan Eet</string>
+    <string name="can_t_miss_spots_to_dine_wine_and_feast">Moenie-mis-plekke om te eet, wyn en smul</string>
+    <string name="places_to_visit">Plekke om te besoek</string>
+    <string name="top_attractions_and_must_see_places">Top-besienswaardighede en moet-sien plekke</string>
+
+    <string name="the_best_places_to_eat_in">Die beste plekke om te eet in</string>
+    <string name="no_restaurants_found">Geen restaurante gevind nie</string>
+
+    <string name="itinerary">Reisplan</string>
+    <string name="see_your_entire_trip_at_a_glance">Sien jou hele reis in een oogopslag</string>
+    <string name="no_trips_yet_tap_to_plan_one">Nog geen reise nie — tik om een te beplan</string>
+
+    <string name="hello">Hallo</string>
+    <string name="please_select_your_preferred_nlanguage">Kies asseblief jou voorkeur-\ntaal</string>
+
+    <!-- === Ontbrekende sleutels (Tale, Vanlyn kaarte, Aanboord, Plekbeskrywing) === -->
+    <string name="action_continue">Gaan voort</string>
+
+    <string name="offline_maps">Vanlyn kaarte</string>
+    <string name="search_for_places_and_get_driving_cycling_or_walking_without_an_internet_connection">
+    Soek plekke en kry motor-, fiets- of staprigtings sonder ’n internetverbinding
+</string>
+
+    <!-- Aanboord -->
+    <string name="discover_n_destinations">Ontdek\nBestemmings</string>
+    <string name="find_hidden_gems_attractions_and_n_experiences_tailored_to_you">
+    Vind verborge juwele, besienswaardighede en\nervarings wat by jou pas
+</string>
+    <string name="smart_n_itineraries">Slim\nReisplanne</string>
+    <string name="plan_your_days_with_ai_powered_n_recommendations">
+    Beplan jou dae met KI-aanbevelings\n
+</string>
+    <string name="budget_and_n_offline_tools">Begroting en\nVanlyn Nutsgoed</string>
+    <string name="track_spending_and_explore_even_n_without_wi_fi">
+    Hou uitgawes dop en verken selfs\nsonder Wi-Fi
+</string>
+
+    <string name="skipbutton">Slaan oor</string>
+
+    <!-- Plekbeskrywing -->
+    <string name="louvre_museum">Louvre-museum</string>
+    <string name="text">Teks</string>
+    <string name="overview">Oorsig</string>
+    <string name="highlights">Hoogtepunte</string>
+    <string name="hours">Ure</string>
+    <string name="address">Adres</string>
+
+    <string name="the_louvre_museum_in_paris_is_the_world_s_largest_and_most_visited_art_museum_once_a_royal_palace_it_showcases_masterpieces_from_ancient_civilizations_to_the_19th_century_including_the_mona_lisa_and_venus_de_milo">
+    Die Louvre-museum in Parys is die wêreld se grootste en mees besoekte kunsmuseum. Dit was eens ’n koninklike paleis en vertoon meesterwerke van antieke beskawings tot die 19de eeu, insluitend die Mona Lisa en Venus de Milo.
+</string>
+
+    <!-- Ontbrekende sleutels -->
+    <string name="phone">Foon</string>
+    <string name="reviews">Resensies</string>
+
+    <string name="the_best_places_to_visit_in">Die beste plekke om te besoek in</string>
+    <string name="no_attractions_found">Geen besienswaardighede gevind nie</string>
+
+    <string name="day_0_out_of_5">Dag 0 uit 5</string>
+
+    <string name="reminders">Herinnerings</string>
+    <string name="e_g_call_hotel">bv. Skakel hotel</string>
+    <string name="share_itinerary">Deel reisplan</string>
+
+    <string name="create_itinerary">Skep reisplan</string>
+    <string name="where_to">Waarheen?</string>
+    <string name="type_of_holiday">Tipe vakansie</string>
+    <string name="budget">Begroting</string>
+    <string name="e_g_r30_000">bv. R30 000</string>
+
+    <string name="interests">Belangstellings</string>
+    <string name="what_types_of_travel_do_you_like_nto_do">Watter tipes reis hou jy van\nom te doen?</string>
+
+    <string name="profile">Profiel</string>
+    <string name="profile_picture">Profielprent</string>
+    <string name="john_doe">John Doe</string>
+    <!-- === Profiel & Gestoorde reise (ontbrekende sleutels) === -->
+    <string name="edit">Wysig</string>
+    <string name="name">Naam</string>
+    <string name="john">John</string>
+    <string name="surame">Van</string>
+    <string name="doe">Doe</string>
+    <string name="email">E-pos</string>
+    <string name="johndoe_gmail_com">johndoe@gmail.com</string>
+    <string name="date_of_birth">Geboortedatum</string>
+    <string name="dd_mm_yyyy">DD/MM/JJJJ</string>
+    <string name="phone_number">Telefoonnommer</string>
+    <string name="sample_za_phone">+27 123 4567</string>
+    <string name="language">Taal</string>
+    <string name="notifications">Kennisgewings</string>
+    <string name="currency">Geldeenheid</string>
+    <string name="weather_units">Weereenhede</string>
+    <string name="logout">Teken uit</string>
+    <string name="help">Hulp</string>
+
+    <string name="favourites">Gunstelinge</string>
+
+    <!-- Gestoorde reise -->
+    <string name="your_favourite_destinations">Jou gunsteling bestemmings</string>
+    <string name="no_favourites_yet">Nog geen gunstelinge nie</string>
+
+    <!-- Melding gedeel -->
+    <string name="start_your_ntravel_journey">Begin jou\nreissamewerking</string>
+    <string name="username">Gebruikersnaam</string>
+    <string name="password">Wagwoord</string>
+    <string name="forgot_password">Wagwoord vergeet?</string>
+    <string name="sign_in">Teken in</string>
+    <string name="don_t_have_an_account">Het jy nie ’n rekening nie?</string>
+    <string name="sign_up">Registreer</string>
+    <string name="full_name">Volle naam</string>
+    <string name="email_address">E-posadres</string>
+
+    <!-- Sosiale aanmelding -->
+    <string name="sign_up_with_google_or_github">Registreer met Google of GitHub</string>
+    <string name="sign_in_with_google_or_github">Teken in met Google of GitHub</string>
+
+    <!-- Nutsgoed -->
+    <string name="tools">Nutsgoed</string>
+    <string name="weather_forecast">Weerberig</string>
+
+    <!-- Nutsgoed / bladsye -->
+    <string name="currency_converter">Geldeenheid-omskakelaar</string>
+    <string name="ai_itinerary">KI-reisplan</string>
+    <string name="packing_nchecklist">Paklys\nKontrolelys</string>
+    <string name="offline_nmaps">Vanlyn\nKaarte</string>
+    <string name="saved_trips_n_places">Gestoorde reise\n plekke</string>
+
+    <!-- Weer / voorspelling -->
+    <string name="day">Dag</string>
+    <string name="weather">Weer</string>
+    <string name="today">Vandag</string>
+    <string name="cloudy">Bewolk</string>
+    <string name="paris_france">Parys, Frankryk</string>
+    <string name="details">Besonderhede</string>
+    <string name="sunrise">Sonsopkoms</string>
+    <string name="precipitation">Neerslag</string>
+    <string name="visibility">Sigbaarheid</string>
+
+
+    <!-- Weerbesonderhede -->
+    <string name="clear_view">Duidelike uitsig</string>
+    <string name="humidity">Humiditeit</string>
+    <string name="percent_90">90%</string>
+    <string name="dew_point_is_12">Doupunt is 12°</string>
+
+    <!-- Hernoemde ongeldige sleutels -->
+    <string name="temp_17_c">17°C</string>
+    <string name="sunset_time_00_00">Sonsondergang 00:00</string>
+    <string name="precip_5mm">5mm</string>
+    <string name="dist_12km">12km</string>
+
+    <!-- Gunstelinge / Reise -->
+    <string name="your">Jou</string>
+    <string name="your_favourites">Jou gunstelinge</string>
+    <string name="keep_track_of_the_spots_you_can_t_wait_to_visit">Hou tred met die plekke wat jy nie kan wag om te besoek nie</string>
+    <string name="check_out_all_your_favourites_spots">Kyk na al jou gunsteling plekke</string>
+    <string name="trip">Reis</string>
+    <string name="saved_restaurants">Gestoorde restaurante</string>
+    <string name="saved_attractions">Gestoorde besienswaardighede</string>
+    <string name="saved_activities">Gestoorde aktiwiteite</string>
+
+    <!-- KI-voorstelkaart -->
+    <string name="new_york_city">New York City</string>
+    <string name="bright_lights_buzzing_streets_and_endless_adventures">Helderroetes, bruisende strate en eindelose avonture</string>
+    <string name="read_more">Lees meer</string>
+
+
+    <!-- Kontrolelys / items -->
+    <string name="item_name">Itemnaam</string>
+    <string name="interest">Belangstelling</string>
+
+    <!-- Weerlys items -->
+    <string name="mon">Ma</string>
+    <string name="clear_sky">Helder lug</string>
+    <string name="time_09_00">09:00</string>
+    <string name="time_14_00">14:00</string>
+    <string name="temp_25_c">25°C</string>
+
+    <!-- Dagplan voorbeeld -->
+    <string name="breakfast_at_cafe_roma">Ontbyt by Café Roma</string>
+    <string name="near_hotel">Naby hotel</string>
+
+    <!-- Reisplankaart -->
+    <string name="dates_01_june_05_june">01 Junie – 05 Junie</string>
+
+    <!-- Taalkeuse -->
+    <string name="english">Engels</string>
+
+    <!-- Plekkaarte -->
+    <string name="place_name">Pleknaam</string>
+    <string name="short_description_of_the_venue_goes_here">Kort beskrywing van die plek kom hier</string>
+    <string name="address_123_rue_something_paris">123 Rue Something, Parys</string>
+    <string name="short_description_from_ai_places">Kort beskrywing vanaf KI-Plekke</string>
+    <string name="postcode_75001_paris_france">75001, Parys, Frankryk</string>
+
+    <!-- Hart / gestoorde reise -->
+    <string name="plan_a_trip">Beplan ’n reis</string>
+    <string name="guide">Gids</string>
+    <string name="trip_image">Reisbeeld</string>
+
+    <!-- Hernoem uit ongeldige name -->
+    <string name="date_01_june">01 Junie</string>
+    <string name="date_18_june">18 Junie</string>
+
+
+
+</resources>

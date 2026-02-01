@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/welcomeFragment">
+
+    <!-- ================= Onboarding & Auth ================= -->
+
+    <fragment
+        android:id="@+id/welcomeFragment"
+        android:name="com.example.venturetravels.fragments.signup_signin.WelcomeFragment"
+        android:label="Welcome">
+        <action
+            android:id="@+id/action_welcomeFragment_to_signInFragment"
+            app:destination="@id/signInFragment"
+            app:popUpTo="@id/welcomeFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/signInFragment"
+        android:name="com.example.venturetravels.fragments.signup_signin.SignInFragment"
+        android:label="Sign In">
+        <action
+            android:id="@+id/action_signInFragment_to_nav_home"
+            app:destination="@id/nav_home"
+            app:popUpTo="@id/signInFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_signInFragment_to_signUpFragment"
+            app:destination="@id/signUpFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/signUpFragment"
+        android:name="com.example.venturetravels.fragments.signup_signin.SignUpFragment"
+        android:label="Sign Up">
+        <action
+            android:id="@+id/action_signUpFragment_to_nav_home"
+            app:destination="@id/nav_home"
+            app:popUpTo="@id/signInFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_signUpFragment_to_onboardingPage1Fragment"
+            app:destination="@id/onboardingPage1Fragment"
+            app:popUpTo="@id/signInFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/onboardingPage1Fragment"
+        android:name="com.example.venturetravels.fragments.onboarding.Onboarding_page1"
+        android:label="Onboarding 1">
+        <action
+            android:id="@+id/action_onboardingPage1Fragment_to_onboardingPage2Fragment"
+            app:destination="@id/onboardingPage2Fragment" />
+        <action
+            android:id="@+id/action_onboardingPage1Fragment_to_languageFragment"
+            app:destination="@id/languageFragment"
+            app:popUpTo="@id/onboardingPage1Fragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- Activities (takes cityName argument) -->
+    <fragment
+        android:id="@+id/activitiesFragment"
+        android:name="com.example.venturetravels.fragments.ActivitiesFragment"
+        android:label="Activities">
+        <argument
+            android:name="cityName"
+            app:argType="string"
+            android:defaultValue="Paris" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/onboardingPage2Fragment"
+        android:name="com.example.venturetravels.fragments.onboarding.Onboarding_page2"
+        android:label="Onboarding 2">
+        <action
+            android:id="@+id/action_onboardingPage2Fragment_to_onboardingPage3Fragment"
+            app:destination="@id/onboardingPage3Fragment" />
+        <action
+            android:id="@+id/action_onboardingPage2Fragment_to_languageFragment"
+            app:destination="@id/languageFragment"
+            app:popUpTo="@id/onboardingPage1Fragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/onboardingPage3Fragment"
+        android:name="com.example.venturetravels.fragments.onboarding.Onboarding_page3"
+        android:label="Onboarding 3">
+        <action
+            android:id="@+id/action_onboardingPage3Fragment_to_languageFragment"
+            app:destination="@id/languageFragment"
+            app:popUpTo="@id/onboardingPage1Fragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/languageFragment"
+        android:name="com.example.venturetravels.model.language.LanguageFragment"
+        android:label="Language">
+        <action
+            android:id="@+id/action_languageFragment_to_preferencesFragment"
+            app:destination="@id/preferencesFragment"
+            app:popUpTo="@id/languageFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/preferencesFragment"
+        android:name="com.example.venturetravels.fragments.preferences.PreferencesFragment"
+        android:label="Preferences">
+        <action
+            android:id="@+id/action_preferencesFragment_to_nav_home"
+            app:destination="@id/nav_home"
+            app:popUpTo="@id/welcomeFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- =================== Bottom-Nav Top-Level =================== -->
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.example.venturetravels.fragments.HomePageFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home_page">
+        <action
+            android:id="@+id/action_nav_home_to_ToolsFragment"
+            app:destination="@id/toolsFragment" />
+        <action
+            android:id="@+id/action_nav_home_to_weatherForecastFragment"
+            app:destination="@id/weatherForecastFragment" />
+        <action
+            android:id="@+id/action_nav_home_to_currencyConverterFragment"
+            app:destination="@id/currencyConverterFragment" />
+        <action
+            android:id="@+id/action_nav_home_to_exploreFragment"
+            app:destination="@id/exploreFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_settings"
+        android:name="com.example.venturetravels.fragments.Tools.ToolsPageFragment"
+        android:label="Settings"
+        tools:layout="@layout/fragment_tools_page" />
+
+
+    <fragment
+        android:id="@+id/nav_travel"
+        android:name="com.example.venturetravels.fragments.ItineraryFragment"
+        android:label="Itinerary"
+        tools:layout="@layout/fragment_itinerary" />
+
+    <fragment
+        android:id="@+id/nav_profile"
+        android:name="com.example.venturetravels.fragments.profilepage.ProfilePageFragment"
+        android:label="Profile"
+        tools:layout="@layout/fragment_profile_page" />
+
+    <!-- =================== Feature Screens =================== -->
+
+    <fragment
+        android:id="@+id/exploreFragment"
+        android:name="com.example.venturetravels.fragments.ExploreFragment"
+        android:label="Explore">
+        <argument
+            android:name="city"
+            app:argType="string"
+            android:defaultValue="" />
+        <argument
+            android:name="query"
+            app:argType="string"
+            android:defaultValue="" />
+        <argument
+            android:name="q"
+            app:argType="string"
+            android:defaultValue="" />
+        <action
+            android:id="@+id/action_exploreFragment_to_goEatFragment"
+            app:destination="@id/goEatFragment" />
+        <action
+            android:id="@+id/action_exploreFragment_to_placesToVisitFragment"
+            app:destination="@id/placesToVisitFragment" />
+        <action
+            android:id="@+id/action_exploreFragment_to_activitiesFragment"
+            app:destination="@id/activitiesFragment" />
+        <action
+            android:id="@+id/action_exploreFragment_to_nav_home"
+            app:destination="@id/nav_home" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/goEatFragment"
+        android:name="com.example.venturetravels.fragments.GoEatFragment"
+        android:label="Go Eat">
+        <argument
+            android:name="arg_area"
+            app:argType="string"
+            android:defaultValue="Paris" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/placesToVisitFragment"
+        android:name="com.example.venturetravels.fragments.PlacesToVisitFragment"
+        android:label="Places To Visit">
+        <argument
+            android:name="cityName"
+            app:argType="string"
+            android:defaultValue="Paris" />
+    </fragment>
+
+    <!-- Details screen (kept even if you open Maps directly elsewhere) -->
+    <fragment
+        android:id="@+id/placeDescriptionFragment"
+        android:name="com.example.venturetravels.fragments.PlaceDescriptionFragment"
+        android:label="Place Description" />
+
+    <!-- Tools hub (legacy) -->
+    <fragment
+        android:id="@+id/toolsFragment"
+        android:name="com.example.venturetravels.fragments.Tools.ToolsPageFragment"
+        android:label="Tools">
+        <action
+            android:id="@+id/action_toolsFragment_to_weatherForecastFragment"
+            app:destination="@id/weatherForecastFragment" />
+        <action
+            android:id="@+id/action_toolsFragment_to_currencyConverterFragment"
+            app:destination="@id/currencyConverterFragment" />
+    </fragment>
+
+    <!-- Offline Maps -->
+    <fragment
+        android:id="@+id/offlineMapsFragment"
+        android:name="com.example.venturetravels.offlinemaps.OfflineMapsFragment"
+        android:label="Offline Maps">
+
+        <action
+            android:id="@+id/action_offlineMapsFragment_to_downloadMapFragment"
+            app:destination="@id/downloadMapFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/downloadMapFragment"
+        android:name="com.example.venturetravels.offlinemaps.DownloadMapFragment"
+        android:label="Download New Map" />
+
+    <fragment
+        android:id="@+id/offlineMapViewerFragment"
+        android:name="com.example.venturetravels.offlinemaps.OfflineMapViewerFragment"
+        android:label="Offline Map Viewer"
+        tools:layout="@layout/fragment_offline_map_viewer" />
+
+    <action
+        android:id="@+id/action_offlineMapsFragment_to_offlineMapViewerFragment"
+        app:destination="@id/offlineMapViewerFragment" />
+
+
+    <!-- Weather -->
+    <fragment
+        android:id="@+id/weatherForecastFragment"
+        android:name="com.example.venturetravels.fragments.Weather.WeatherForecastFragment"
+        android:label="Weather Forecast">
+        <action
+            android:id="@+id/action_weatherForecastFragment_to_weatherDetailFragment"
+            app:destination="@id/weatherDetailFragment" />
+        <action
+            android:id="@+id/action_weatherForecastFragment_to_toolsFragment"
+            app:destination="@id/toolsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/weatherDetailFragment"
+        android:name="com.example.venturetravels.fragments.Weather.WeatherDetailFragment"
+        android:label="Weather Details" />
+
+    <fragment
+        android:id="@+id/currencyConverterFragment"
+        android:name="com.example.venturetravels.fragments.Tools.CurrencyConverterFragment"
+        android:label="Currency Converter" />
+
+    <!-- ====== Plan Trip + Itinerary (AI-generated plan) ====== -->
+    <fragment
+        android:id="@+id/planTripFragment"
+        android:name="com.example.venturetravels.fragments.PlanTripFragment"
+        android:label="Plan a Trip">
+        <action
+            android:id="@+id/action_planTripFragment_to_planItineraryFragment"
+            app:destination="@id/planItineraryFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/planItineraryFragment"
+        android:name="com.example.venturetravels.fragments.PlanItineraryFragment"
+        android:label="Plan Itinerary">
+        <argument android:name="destination" app:argType="string" android:defaultValue=""/>
+        <argument android:name="holidayType" app:argType="string" android:defaultValue=""/>
+        <argument android:name="startDate"  app:argType="string" app:nullable="true"/>
+        <argument android:name="endDate"    app:argType="string" app:nullable="true"/>
+        <argument android:name="currency"   app:argType="string" android:defaultValue="R"/>
+        <argument android:name="budget"     app:argType="integer" android:defaultValue="-1"/>
+        <argument android:name="days"       app:argType="integer" android:defaultValue="0"/>
+    </fragment>
+
+    <!-- ============ Checklist screens (Option B) ============ -->
+
+    <fragment
+        android:id="@+id/PackingChecklistFragment"
+        android:name="com.example.venturetravels.fragments.Tools.PackingChecklistFragment"
+        android:label="Packing Checklist"
+        tools:layout="@layout/fragment_packing_checklist">
+        <action
+            android:id="@+id/action_PackingChecklistFragment_to_AddChecklistCategoryFragment"
+            app:destination="@id/AddChecklistCategoryFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/AddChecklistCategoryFragment"
+        android:name="com.example.venturetravels.fragments.Tools.AddChecklistCategoryFragment"
+        android:label="Add Checklist Category"
+        tools:layout="@layout/fragment_add_checklist_category" />
+
+    <fragment
+        android:id="@+id/dayPlannerFragment"
+        android:name="com.example.venturetravels.fragments.DayPlannerFragment"
+        android:label="Day Planner"
+        tools:layout="@layout/fragment_day_planner">
+        <argument
+            android:name="tripId"
+            app:argType="string" />
+        <argument
+            android:name="tripTitle"
+            app:argType="string"
+            android:defaultValue="Trip" />
+    </fragment>
+    <fragment
+        android:id="@+id/addChecklistCategoryFragment"
+        android:name="com.example.venturetravels.fragments.Tools.AddChecklistCategoryFragment"
+        android:label="Add Category" />
+
+    <!-- ========= NEW: Saved Trips / Places ========= -->
+    <fragment
+        android:id="@+id/savedTripsFragment"
+        android:name="com.example.venturetravels.fragments.SavedTripsFragment"
+        android:label="Saved Trips"
+        tools:layout="@layout/fragment_saved_trips" />
+
+</navigation>

@@ -1,0 +1,447 @@
+package com.example.venturetravels.fragments.signup_signin
+
+import android.content.Context
+import android.content.SharedPreferences
+import android.os.Bundle
+import android.text.TextUtils
+import android.util.Log
+import android.util.Patterns
+import android.view.LayoutInflater
+import android.view.View
+import android.view.ViewGroup
+import android.widget.EditText
+import android.widget.ImageButton
+import android.widget.TextView
+import android.widget.Toast
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.appcompat.widget.AppCompatButton
+import androidx.biometric.BiometricManager
+import androidx.biometric.BiometricPrompt
+import androidx.core.content.ContextCompat
+import androidx.core.view.isVisible
+import androidx.fragment.app.Fragment
+import androidx.navigation.fragment.findNavController
+import com.example.venturetravels.R
+import com.google.android.gms.auth.api.signin.GoogleSignIn
+import com.google.android.gms.auth.api.signin.GoogleSignInClient
+import com.google.android.gms.auth.api.signin.GoogleSignInOptions
+import com.google.android.gms.common.api.ApiException
+import com.google.firebase.auth.FirebaseAuth
+import com.google.firebase.auth.GoogleAuthProvider
+import com.google.firebase.auth.OAuthProvider
+
+class SignInFragment : Fragment() {
+
+    companion object {
+        private const val TAG = "SignInFragment"
+        private const val RC_GOOGLE_SIGN_IN = 9001
+        private const val PREFS_NAME = "biometric_prefs"
+        private const val KEY_BIOMETRIC_ENABLED = "biometric_enabled"
+        private const val KEY_SAVED_EMAIL = "saved_email"
+    }
+
+    // Firebase
+    private lateinit var auth: FirebaseAuth
+    private lateinit var googleClient: GoogleSignInClient
+
+    // Biometric
+    private lateinit var biometricPrompt: BiometricPrompt
+    private lateinit var promptInfo: BiometricPrompt.PromptInfo
+    private lateinit var prefs: SharedPreferences
+
+    // Views
+    private lateinit var btnBack: ImageButton
+    private lateinit var btnGoogle: ImageButton
+    private lateinit var btnGitHub: ImageButton
+    private lateinit var btnSignIn: AppCompatButton
+    private var btnBiometric: ImageButton? = null // Make nullable
+    private lateinit var etEmail: EditText
+    private lateinit var etPassword: EditText
+    private lateinit var tvForgotPassword: TextView
+    private lateinit var tvSignUpLink: TextView
+
+    // Google sign-in launcher
+    private val googleSignInLauncher = registerForActivityResult(
+        ActivityResultContracts.StartActivityForResult()
+    ) { result ->
+        Log.d(
+            TAG,
+            "GoogleSignInLauncher: resultCode=${result.resultCode}, data=${result.data}"
+        )
+
+        val task = GoogleSignIn.getSignedInAccountFromIntent(result.data)
+        try {
+            val account = task.getResult(ApiException::class.java)
+            Log.d(
+                TAG,
+                "Google account retrieved: email=${account.email}, id=${account.id}, " +
+                        "hasIdToken=${account.idToken != null}"
+            )
+
+            val credential = GoogleAuthProvider.getCredential(account.idToken, null)
+            Log.d(TAG, "Signing in with Google credential…")
+
+            setUiEnabled(false)
+            auth.signInWithCredential(credential)
+                .addOnCompleteListener { signInTask ->
+                    setUiEnabled(true)
+                    if (signInTask.isSuccessful) {
+                        Log.d(TAG, "Firebase signInWithCredential SUCCESS (Google).")
+                        toast("Signed in with Google")
+                        // Enable biometric for future logins
+                        enableBiometricIfAvailable(account.email ?: "")
+                        onSignedIn()
+                    } else {
+                        val msg = signInTask.exception?.localizedMessage
+                        Log.e(
+                            TAG,
+                            "Firebase signInWithCredential FAILED (Google): $msg",
+                            signInTask.exception
+                        )
+                        toast(msg ?: "Google sign in failed")
+                    }
+                }
+        } catch (e: ApiException) {
+            Log.e(
+                TAG,
+                "Google sign-in ApiException: statusCode=${e.statusCode}, message=${e.message}",
+                e
+            )
+            toast("Google sign-in failed: ${e.statusCode}")
+        } catch (e: Exception) {
+            Log.e(TAG, "Google sign-in failed with unexpected error: ${e.message}", e)
+            toast(e.localizedMessage ?: "Google sign in canceled")
+        }
+    }
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+
+        auth = FirebaseAuth.getInstance()
+        prefs = requireContext().getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
+
+        // NOTE: default_web_client_id is generated by google-services.json
+        val webClientId = getString(R.string.default_web_client_id)
+        Log.d(TAG, "Using default_web_client_id from resources: $webClientId")
+
+        val gso = GoogleSignInOptions.Builder(GoogleSignInOptions.DEFAULT_SIGN_IN)
+            .requestIdToken(webClientId)
+            .requestEmail()
+            .build()
+
+        googleClient = GoogleSignIn.getClient(requireContext(), gso)
+        Log.d(TAG, "GoogleSignInClient created.")
+    }
+
+    override fun onCreateView(
+        inflater: LayoutInflater, container: ViewGroup?,
+        savedInstanceState: Bundle?
+    ): View = inflater.inflate(R.layout.fragment_sign_in, container, false)
+
+    override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
+        super.onViewCreated(view, savedInstanceState)
+
+        // Bind views
+        btnBack = view.findViewById(R.id.btnBack)
+        btnGoogle = view.findViewById(R.id.btnGoogle)
+        btnGitHub = view.findViewById(R.id.btnGitHub)
+        btnSignIn = view.findViewById(R.id.btnSignIn)
+        etEmail = view.findViewById(R.id.Username)
+        etPassword = view.findViewById(R.id.Password)
+        tvForgotPassword = view.findViewById(R.id.ForgotPassword)
+        tvSignUpLink = view.findViewById(R.id.SignUpLink)
+
+        // Biometric button - optional, only if it exists in layout
+        val biometricBtn = view.findViewById<ImageButton>(R.id.btnBiometric)
+        if (biometricBtn != null) {
+            btnBiometric = biometricBtn
+            setupBiometricPrompt()
+            checkAndShowBiometricOption()
+        }
+
+        setListeners()
+    }
+
+    private fun setupBiometricPrompt() {
+        val executor = ContextCompat.getMainExecutor(requireContext())
+
+        biometricPrompt = BiometricPrompt(
+            this, executor,
+            object : BiometricPrompt.AuthenticationCallback() {
+
+                override fun onAuthenticationSucceeded(result: BiometricPrompt.AuthenticationResult) {
+                    super.onAuthenticationSucceeded(result)
+                    Log.d(TAG, "Biometric authentication successful")
+
+
+                    val currentUser = auth.currentUser
+                    if (currentUser != null) {
+                        Log.d(TAG, "Firebase session active for: ${currentUser.email}")
+                        toast("Welcome back!")
+                        onSignedIn()
+                    } else {
+                        Log.e(TAG, "No Firebase session found after biometric auth")
+                        toast("Session expired. Please sign in again.")
+
+                        clearBiometricSettings()
+                    }
+                }
+
+                override fun onAuthenticationError(errorCode: Int, errString: CharSequence) {
+                    super.onAuthenticationError(errorCode, errString)
+                    when (errorCode) {
+                        BiometricPrompt.ERROR_NEGATIVE_BUTTON,
+                        BiometricPrompt.ERROR_USER_CANCELED -> {
+                            Log.d(TAG, "Biometric authentication cancelled")
+                        }
+                        BiometricPrompt.ERROR_LOCKOUT,
+                        BiometricPrompt.ERROR_LOCKOUT_PERMANENT -> {
+                            toast("Too many attempts. Use password to sign in.")
+                        }
+                        else -> {
+                            Log.e(TAG, "Biometric authentication error: $errString")
+                            toast("Authentication error: $errString")
+                        }
+                    }
+                }
+
+                override fun onAuthenticationFailed() {
+                    super.onAuthenticationFailed()
+                    toast("Biometric not recognized")
+                }
+            })
+
+        promptInfo = BiometricPrompt.PromptInfo.Builder()
+            .setTitle("Sign In")
+            .setSubtitle("Use your biometric credential")
+            .setDescription("Authenticate to access your account")
+            .setAllowedAuthenticators(
+                BiometricManager.Authenticators.BIOMETRIC_STRONG
+                        or BiometricManager.Authenticators.DEVICE_CREDENTIAL
+            )
+            .build()
+    }
+
+    private fun checkAndShowBiometricOption() {
+
+        val biometricBtn = btnBiometric ?: return
+
+        val biometricEnabled = prefs.getBoolean(KEY_BIOMETRIC_ENABLED, false)
+        val savedEmail = prefs.getString(KEY_SAVED_EMAIL, null)
+
+        //Only shows biometric if Firebase still has an active session
+        val currentUser = auth.currentUser
+        val hasActiveSession = currentUser != null && currentUser.email == savedEmail
+
+        val canShowBiometric = biometricEnabled &&
+                !savedEmail.isNullOrEmpty() &&
+                hasActiveSession &&
+                isBiometricAvailable()
+
+        biometricBtn.isVisible = canShowBiometric
+
+        if (canShowBiometric) {
+            etEmail.setText(savedEmail)
+            Log.d(TAG, "Biometric login available for user: $savedEmail (Active Firebase session)")
+        } else if (biometricEnabled && !savedEmail.isNullOrEmpty() && !hasActiveSession) {
+            Log.d(TAG, "Biometric was enabled but Firebase session expired. Clearing settings.")
+            clearBiometricSettings()
+        }
+    }
+
+    private fun isBiometricAvailable(): Boolean {
+        val biometricManager = BiometricManager.from(requireContext())
+        return when (biometricManager.canAuthenticate(
+            BiometricManager.Authenticators.BIOMETRIC_STRONG
+                    or BiometricManager.Authenticators.DEVICE_CREDENTIAL
+        )) {
+            BiometricManager.BIOMETRIC_SUCCESS -> true
+            else -> false
+        }
+    }
+
+    private fun setListeners() {
+        // Back
+        btnBack.setOnClickListener {
+            activity?.onBackPressedDispatcher?.onBackPressed()
+        }
+
+        // Email/Password sign-in
+        btnSignIn.setOnClickListener {
+            val email = etEmail.text?.toString()?.trim().orEmpty()
+            val password = etPassword.text?.toString()?.trim().orEmpty()
+
+            if (!isValidEmail(email)) {
+                toast("Please enter a valid email address.")
+                return@setOnClickListener
+            }
+            if (password.length < 6) {
+                toast("Password must be at least 6 characters.")
+                return@setOnClickListener
+            }
+
+            Log.d(TAG, "Attempting email/password sign-in for $email")
+
+            setUiEnabled(false)
+            auth.signInWithEmailAndPassword(email, password)
+                .addOnCompleteListener { task ->
+                    setUiEnabled(true)
+                    if (task.isSuccessful) {
+                        Log.d(TAG, "Email/password sign-in SUCCESS for $email")
+                        toast("Signed in")
+                        // Enable biometric for future logins
+                        enableBiometricIfAvailable(email)
+                        onSignedIn()
+                    } else {
+                        val msg = task.exception?.localizedMessage
+                        Log.e(TAG, "Email/password sign-in FAILED: $msg", task.exception)
+                        toast(msg ?: "Sign in failed")
+                    }
+                }
+        }
+
+        // Biometric sign-in
+        btnBiometric?.setOnClickListener {
+            Log.d(TAG, "Biometric button clicked")
+            biometricPrompt.authenticate(promptInfo)
+        }
+
+        // Google sign-in
+        btnGoogle.setOnClickListener {
+            Log.d(TAG, "Google sign-in button clicked, signing out any existing account…")
+            setUiEnabled(false)
+            googleClient.signOut().addOnCompleteListener {
+                Log.d(TAG, "Google signOut complete, launching sign-in intent.")
+                setUiEnabled(true)
+                googleSignInLauncher.launch(googleClient.signInIntent)
+            }
+        }
+
+        // GitHub sign-in
+        btnGitHub.setOnClickListener { signInWithGitHub() }
+
+        // Forgot Password
+        tvForgotPassword.setOnClickListener {
+            val email = etEmail.text?.toString()?.trim().orEmpty()
+            if (!isValidEmail(email)) {
+                toast("Enter your email first to reset password.")
+                return@setOnClickListener
+            }
+            Log.d(TAG, "Requesting password-reset email for $email")
+
+            setUiEnabled(false)
+            auth.sendPasswordResetEmail(email)
+                .addOnCompleteListener { task ->
+                    setUiEnabled(true)
+                    if (task.isSuccessful) {
+                        Log.d(TAG, "Password reset email sent to $email")
+                        toast("Password reset email sent.")
+                    } else {
+                        val msg = task.exception?.localizedMessage
+                        Log.e(TAG, "Password reset FAILED: $msg", task.exception)
+                        toast(msg ?: "Failed to send reset email")
+                    }
+                }
+        }
+
+        // Sign Up link
+        tvSignUpLink.setOnClickListener {
+            Log.d(TAG, "Navigating to SignUpFragment")
+            findNavController().navigate(R.id.signUpFragment)
+        }
+    }
+
+    // --- GitHub OAuth via Firebase ---
+    private fun signInWithGitHub() {
+        Log.d(TAG, "Starting GitHub sign-in flow…")
+
+        val pending = auth.pendingAuthResult
+        if (pending != null) {
+            Log.d(TAG, "Found pending GitHub auth result, attaching listeners.")
+            setUiEnabled(false)
+            pending.addOnCompleteListener { task ->
+                setUiEnabled(true)
+                if (task.isSuccessful) {
+                    Log.d(TAG, "GitHub sign-in SUCCESS (pending result).")
+                    toast("Signed in with GitHub")
+                    // Enable biometric for future logins
+                    val email = auth.currentUser?.email ?: ""
+                    enableBiometricIfAvailable(email)
+                    onSignedIn()
+                } else {
+                    val msg = task.exception?.localizedMessage
+                    Log.e(TAG, "GitHub sign-in FAILED (pending): $msg", task.exception)
+                    toast(msg ?: "GitHub sign in failed")
+                }
+            }
+            return
+        }
+
+        val provider = OAuthProvider.newBuilder("github.com")
+        provider.addCustomParameter("allow_signup", "false")
+        provider.scopes = listOf("user:email")
+
+        Log.d(TAG, "Launching GitHub provider sign-in activity.")
+        setUiEnabled(false)
+        auth.startActivityForSignInWithProvider(requireActivity(), provider.build())
+            .addOnCompleteListener { task ->
+                setUiEnabled(true)
+                if (task.isSuccessful) {
+                    Log.d(TAG, "GitHub sign-in SUCCESS.")
+                    toast("Signed in with GitHub")
+                    // Enable biometric for future logins
+                    val email = auth.currentUser?.email ?: ""
+                    enableBiometricIfAvailable(email)
+                    onSignedIn()
+                } else {
+                    val msg = task.exception?.localizedMessage
+                    Log.e(TAG, "GitHub sign-in FAILED: $msg", task.exception)
+                    toast(msg ?: "GitHub sign in failed")
+                }
+            }
+    }
+
+    private fun enableBiometricIfAvailable(email: String) {
+        if (isBiometricAvailable() && email.isNotEmpty()) {
+            prefs.edit().apply {
+                putBoolean(KEY_BIOMETRIC_ENABLED, true)
+                putString(KEY_SAVED_EMAIL, email)
+                apply()
+            }
+            Log.d(TAG, "Biometric login enabled for: $email")
+        }
+    }
+
+    private fun clearBiometricSettings() {
+        prefs.edit().apply {
+            putBoolean(KEY_BIOMETRIC_ENABLED, false)
+            remove(KEY_SAVED_EMAIL)
+            apply()
+        }
+        btnBiometric?.isVisible = false
+        Log.d(TAG, "Biometric settings cleared")
+    }
+
+    // --- Helpers ---
+    private fun isValidEmail(email: String): Boolean =
+        !TextUtils.isEmpty(email) && Patterns.EMAIL_ADDRESS.matcher(email).matches()
+
+    private fun setUiEnabled(enabled: Boolean) {
+        btnGoogle.isEnabled = enabled
+        btnGitHub.isEnabled = enabled
+        btnSignIn.isEnabled = enabled
+        btnBiometric?.isEnabled = enabled
+        etEmail.isEnabled = enabled
+        etPassword.isEnabled = enabled
+        tvForgotPassword.isEnabled = enabled
+        tvSignUpLink.isEnabled = enabled
+    }
+
+    private fun toast(msg: String) =
+        Toast.makeText(requireContext(), msg, Toast.LENGTH_SHORT).show()
+
+    private fun onSignedIn() {
+        Log.d(TAG, "Navigation after successful sign-in → nav_home")
+        findNavController().navigate(R.id.action_signInFragment_to_nav_home)
+    }
+}

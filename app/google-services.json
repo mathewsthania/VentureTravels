@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "855587793145",
+    "project_id": "venturetravels-3533f",
+    "storage_bucket": "venturetravels-3533f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:855587793145:android:f94ef4416dcdca41869a28",
+        "android_client_info": {
+          "package_name": "com.example.venturetravels"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "855587793145-6372pjgtsltg64ki1bhl9utbfqtifell.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.venturetravels",
+            "certificate_hash": "874b991f659f01d633d5190c584888b30d573696"
+          }
+        },
+        {
+          "client_id": "855587793145-a2ot6cip580448lcccfu3nnu9d7gerqe.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACmEUF1_YkI_lEXO1T7O5BI2pGVS39tgg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "855587793145-a2ot6cip580448lcccfu3nnu9d7gerqe.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

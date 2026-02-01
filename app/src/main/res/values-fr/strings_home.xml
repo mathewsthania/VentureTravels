@@ -1,0 +1,396 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VentureTravels</string>
+
+    <!-- Descriptions / icônes -->
+    <string name="weather_icon">Icône météo</string>
+    <string name="place_image">Image du lieu</string>
+    <string name="search_icon">Rechercher</string>
+    <string name="cd_search_icon">Rechercher</string>
+
+    <!-- Onboarding -->
+    <string name="skip_text"><u>passer</u></string>
+    <string name="profile_username"><u>@johndoe</u></string>
+
+    <!-- Sélection de dates / planification -->
+    <string name="select_start_date">Sélectionner la date de début</string>
+    <string name="select_end_date">Sélectionner la date de fin</string>
+    <string name="start_planning">Commencer la planification</string>
+
+    <!-- Favoris -->
+    <string name="favorite">Ajouter aux favoris</string>
+
+    <!-- Cartes du tableau de bord -->
+    <string name="cd_weather">Météo</string>
+    <string name="cd_currency_converter">Convertisseur de devises</string>
+    <string name="cd_checklist">Liste de contrôle</string>
+    <string name="cd_itinerary">Itinéraire</string>
+    <string name="cd_offline_maps">Cartes hors ligne</string>
+
+    <!-- Actions générales -->
+    <string name="add">Ajouter</string>
+    <string name="save">Enregistrer</string>
+    <string name="delete">Supprimer</string>
+
+    <!-- Liste de contrôle -->
+    <string name="packing_checklist_title">Liste de bagages</string>
+    <string name="add_new">Ajouter nouveau</string>
+    <string name="ai_essentials">Essentiels par IA</string>
+    <string name="hint_new_item">Nouvel élément (ex. brosse à dents)</string>
+    <string name="add_item_to">Ajouter un élément à “%1$s”</string>
+    <string name="enter_an_item">Saisir un élément</string>
+    <string name="item">Élément</string>
+    <string name="category">Catégorie</string>
+    <string name="edit_checklist_item">Modifier l’élément de la liste</string>
+    <string name="both_required">Les deux champs sont requis</string>
+    <string name="delete_item">Supprimer l’élément</string>
+    <string name="remove_item_from_checklist">Supprimer “%1$s” de votre liste?</string>
+
+    <!-- Exemples / aperçus -->
+    <string name="sample_category">Nécessaires pour l’aéroport</string>
+    <string name="ai_item_sample_name">Crème solaire SPF50</string>
+    <string name="ai_item_sample_reason">Protection UV pour les sorties en plein air.</string>
+
+    <!-- Divers / modèle -->
+    <string name="hello_blank_fragment">Bonjour fragment vide</string>
+    <string name="em_dash">&#8212;</string>
+
+    <!-- Accueil / Explorer -->
+    <string name="home_explore_title">Explorer</string>
+    <string name="home_welcome_back_prefix">Bon retour,</string>
+    <string name="home_search_hint">Rechercher des lieux, ex. Paris ou pizza à Rome</string>
+    <string name="home_quick_access">Accès rapide</string>
+    <string name="home_weather">Météo</string>
+    <string name="home_converter">Convertisseur</string>
+    <string name="home_checklist">Liste de contrôle</string>
+    <string name="home_itinerary">Itinéraire</string>
+    <string name="home_offline">Hors ligne</string>
+    <string name="home_saved_trips">Vos voyages enregistrés</string>
+    <string name="home_see_all">Tout voir</string>
+    <string name="home_no_saved_trips">Aucun voyage enregistré :(</string>
+    <string name="home_ai_picks_header">Sélections de l’IA</string>
+    <string name="home_no_suggestions_yet">Pas encore de suggestions.</string>
+
+    <!-- Chaînes ajoutées lors de la résolution du patch -->
+    <string name="textview">Texte</string>
+    <string name="add_activity">+ Ajouter une activité</string>
+    <string name="placeholder">Espace réservé</string>
+    <string name="day_1_sunday_1_june">Jour 1   --&gt;  DIMANCHE, 1 JUIN</string>
+
+    <!-- === Clés manquantes pour l’i18n === -->
+    <string name="sign_in_with_google">Se connecter avec Google</string>
+    <string name="sign_in_with_facebook">Se connecter avec Facebook</string>
+    <string name="sign_in_with_github">Se connecter avec GitHub</string>
+
+    <string name="app_logo">Logo de l’application</string>
+
+    <string name="explore_the_world_nyour_way">Explorez le monde à votre façon</string>
+    <string name="explore_now">Explorer maintenant</string>
+
+    <!-- Dialogue : Ajouter un élément d’itinéraire -->
+    <string name="add_itinerary_item">Ajouter un élément d’itinéraire</string>
+    <string name="enter_time_e_g_09_00">Saisir l’heure (ex. 09:00)</string>
+    <string name="enter_activity_e_g_breakfast_at_cafe_roma">Saisir l’activité (ex. Petit-déjeuner au Café Roma)</string>
+    <string name="confirm">Confirmer</string>
+
+    <!-- Dialogue : Ajouter un voyage -->
+    <string name="add_trip">Ajouter un voyage</string>
+    <string name="e_g_london_hawaii_fiji">ex. Londres, Hawaï, Fidji</string>
+    <string name="dates_optional">Dates (facultatif)</string>
+    <string name="start_date">Date de début</string>
+    <string name="end_date">Date de fin</string>
+
+    <!-- Cohérence de casse pour la mise en page -->
+    <string name="textView">Texte</string>
+
+    <!-- === Clés de dialogue/action manquantes === -->
+    <string name="change_password">Changer le mot de passe</string>
+    <string name="close_dialog">Fermer la boîte de dialogue</string>
+    <string name="current_password">Mot de passe actuel</string>
+    <string name="new_password">Nouveau mot de passe</string>
+    <string name="confirm_password">Confirmer le mot de passe</string>
+
+    <string name="change_profile_picture">Changer la photo de profil</string>
+    <string name="take_a_picture">Prendre une photo</string>
+    <string name="select_from_gallery">Sélectionner depuis la galerie</string>
+
+    <string name="are_you_sure_you_would_like_to_delete_this_day_from_your_planner">
+    Voulez-vous vraiment supprimer ce jour de votre planificateur?
+</string>
+    <string name="are_you_sure_you_would_like_to_delete_this_downloaded_map">
+    Voulez-vous vraiment supprimer cette carte téléchargée?
+</string>
+
+    <string name="yes">Oui</string>
+    <string name="cancel">Annuler</string>
+
+    <string name="set_a_budget">Définir un budget</string>
+    <string name="e_g_r500">ex. 500R</string>
+
+    <string name="filter">Filtrer</string>
+
+    <string name="set_a_rating">Définir une note</string>
+    <string name="e_g_4_0">ex. 4,0</string>
+
+    <!-- === Clés manquantes === -->
+    <string name="sort">Trier</string>
+    <string name="activities">Activités</string>
+    <string name="explore_the_coolest_activities_in">Découvrez les activités les plus cool à</string>
+    <string name="paris">Paris</string>
+    <string name="top_activities">Meilleures activités</string>
+    <string name="fun_things_to_do_around_town">Choses amusantes à faire en ville</string>
+    <string name="see_all">Tout voir</string>
+    <string name="no_activities_found">Aucune activité trouvée</string>
+
+    <string name="add_to_checklist">Ajouter à la liste de contrôle</string>
+    <string name="e_g_toiletries_clothing">ex. articles de toilette, vêtements</string>
+    <string name="e_g_neck_pillow_hairbrush">ex. coussin de nuque, brosse à cheveux</string>
+
+    <string name="converter">Convertisseur</string>
+    <string name="swap_currency">Inverser les devises</string>
+    <string name="zar">ZAR</string>
+    <string name="amount">Montant</string>
+    <string name="south_african_rand">Rand sud-africain</string>
+    <string name="to">à</string>
+    <string name="gbp">GBP</string>
+    <string name="british_pound">Livre sterling</string>
+
+    <!-- === Clés manquantes (Convertisseur, Tableau de bord, Cartes) === -->
+    <string name="exchange_rate">Taux de change</string>
+    <string name="common_exchange_rates">Taux de change courants</string>
+    <string name="eur">EUR</string>
+    <string name="usd">USD</string>
+    <string name="jpy">JPY</string>
+
+    <string name="dashboard">Tableau de bord</string>
+
+    <string name="day_planner">Planificateur de journée</string>
+    <string name="plan_your_holiday_day_to_day">Planifiez vos vacances jour par jour</string>
+
+    <string name="size_of_selected_map_289_9_mb">Taille de la carte sélectionnée : 289,9 Mo</string>
+    <string name="download">Télécharger</string>
+    <string name="back">Retour</string>
+    <string name="download_new_map">Télécharger une nouvelle carte</string>
+    <string name="search_city">Rechercher une ville</string>
+    <string name="search">Rechercher</string>
+    <string name="recent_searches">Recherches récentes</string>
+    <string name="table_mountain">Montagne de la Table</string>
+    <string name="cape_town">Le Cap</string>
+    <string name="france">France</string>
+    <!-- === Clés manquantes (Explorer, Bonnes adresses, Cartes, Itinéraire, Langues) === -->
+    <string name="new_york_ny">New York, NY</string>
+    <string name="united_states">États-Unis</string>
+
+    <string name="explore">Explorer</string>
+    <string name="discover_places">Découvrir des lieux</string>
+    <string name="travel_tips">Conseils de voyage</string>
+    <string name="restaurants">Restaurants</string>
+    <string name="attractions">Attractions</string>
+    <string name="map">Carte</string>
+
+    <string name="go_eat">Bonnes adresses</string>
+    <string name="can_t_miss_spots_to_dine_wine_and_feast">Endroits incontournables pour manger, boire et se régaler</string>
+    <string name="places_to_visit">Lieux à visiter</string>
+    <string name="top_attractions_and_must_see_places">Meilleures attractions et lieux incontournables</string>
+
+    <string name="the_best_places_to_eat_in">Les meilleurs endroits où manger à</string>
+    <string name="no_restaurants_found">Aucun restaurant trouvé</string>
+
+    <string name="itinerary">Itinéraire</string>
+    <string name="see_your_entire_trip_at_a_glance">Aperçu de tout votre voyage</string>
+    <string name="no_trips_yet_tap_to_plan_one">Aucun voyage pour l’instant — touchez pour en planifier un</string>
+
+    <string name="hello">Bonjour</string>
+    <string name="please_select_your_preferred_nlanguage">Veuillez sélectionner votre\nlangue préférée</string>
+
+    <!-- === Clés manquantes (Langues, Cartes hors ligne, Onboarding, Description du lieu) === -->
+    <string name="action_continue">Continuer</string>
+
+    <string name="offline_maps">Cartes hors ligne</string>
+    <string name="search_for_places_and_get_driving_cycling_or_walking_without_an_internet_connection">
+    Recherchez des lieux et obtenez des itinéraires en voiture, à vélo ou à pied sans connexion Internet
+</string>
+
+    <!-- Onboarding -->
+    <string name="discover_n_destinations">Découvrir\ndes destinations</string>
+    <string name="find_hidden_gems_attractions_and_n_experiences_tailored_to_you">
+    Trouvez des pépites, des attractions et\ndes expériences adaptées à vous
+</string>
+    <string name="smart_n_itineraries">Itinéraires\nintelligents</string>
+    <string name="plan_your_days_with_ai_powered_n_recommendations">
+    Planifiez vos journées avec des recommandations\npropulsées par l’IA
+</string>
+    <string name="budget_and_n_offline_tools">Budget et\noutils hors ligne</string>
+    <string name="track_spending_and_explore_even_n_without_wi_fi">
+    Suivez vos dépenses et explorez même\nsans Wi-Fi
+</string>
+
+    <string name="skipbutton">Passer</string>
+
+    <!-- Description du lieu -->
+    <string name="louvre_museum">Musée du Louvre</string>
+    <string name="text">Texte</string>
+    <string name="overview">Aperçu</string>
+    <string name="highlights">Points forts</string>
+    <string name="hours">Horaires</string>
+    <string name="address">Adresse</string>
+
+    <string name="the_louvre_museum_in_paris_is_the_world_s_largest_and_most_visited_art_museum_once_a_royal_palace_it_showcases_masterpieces_from_ancient_civilizations_to_the_19th_century_including_the_mona_lisa_and_venus_de_milo">
+    Le musée du Louvre à Paris est le plus grand et le plus visité au monde. Ancien palais royal, il présente des chefs-d’œuvre des civilisations anciennes jusqu’au XIXe siècle, dont la Joconde et la Vénus de Milo.
+</string>
+
+    <!-- Clés manquantes -->
+    <string name="phone">Téléphone</string>
+    <string name="reviews">Avis</string>
+
+    <string name="the_best_places_to_visit_in">Les meilleurs endroits à visiter à</string>
+    <string name="no_attractions_found">Aucune attraction trouvée</string>
+
+    <string name="day_0_out_of_5">Jour 0 sur 5</string>
+
+    <string name="reminders">Rappels</string>
+    <string name="e_g_call_hotel">ex. Appeler l’hôtel</string>
+    <string name="share_itinerary">Partager l’itinéraire</string>
+
+    <string name="create_itinerary">Créer un itinéraire</string>
+    <string name="where_to">Où aller?</string>
+    <string name="type_of_holiday">Type de vacances</string>
+    <string name="budget">Budget</string>
+    <string name="e_g_r30_000">ex. 30000R</string>
+
+    <string name="interests">Centres d’intérêt</string>
+    <string name="what_types_of_travel_do_you_like_nto_do">Quels types de voyages aimez-vous\nfaire?</string>
+
+    <string name="profile">Profil</string>
+    <string name="profile_picture">Photo de profil</string>
+    <string name="john_doe">John Doe</string>
+
+
+    <!-- === Profil & Voyages enregistrés (clés manquantes) === -->
+    <string name="edit">Modifier</string>
+    <string name="name">Nom</string>
+    <string name="john">John</string>
+    <string name="surame">Nom de famille</string>
+    <string name="doe">Doe</string>
+    <string name="email">E-mail</string>
+    <string name="johndoe_gmail_com">johndoe@gmail.com</string>
+    <string name="date_of_birth">Date de naissance</string>
+    <string name="dd_mm_yyyy">JJ/MM/AAAA</string>
+    <string name="phone_number">Numéro de téléphone</string>
+    <string name="sample_za_phone">+27 123 4567</string>
+    <string name="language">Langue</string>
+    <string name="notifications">Notifications</string>
+    <string name="currency">Devise</string>
+    <string name="weather_units">Unités météo</string>
+    <string name="logout">Se déconnecter</string>
+    <string name="help">Aide</string>
+
+    <string name="favourites">Favoris</string>
+
+    <!-- Voyages enregistrés -->
+    <string name="your_favourite_destinations">Vos destinations favorites</string>
+    <string name="no_favourites_yet">Aucun favori pour l’instant</string>
+
+    <!-- Auth partagé -->
+    <string name="start_your_ntravel_journey">Commencez votre\nvoyage</string>
+    <string name="username">Nom d’utilisateur</string>
+    <string name="password">Mot de passe</string>
+    <string name="forgot_password">Mot de passe oublié?</string>
+    <string name="sign_in">Se connecter</string>
+    <string name="don_t_have_an_account">Pas de compte?</string>
+    <string name="sign_up">S’inscrire</string>
+    <string name="full_name">Nom complet</string>
+    <string name="email_address">Adresse e-mail</string>
+
+    <!-- Auth social -->
+    <string name="sign_up_with_google_or_github">Inscrivez-vous avec Google ou GitHub</string>
+    <string name="sign_in_with_google_or_github">Connectez-vous avec Google ou GitHub</string>
+
+    <!-- Outils -->
+    <string name="tools">Outils</string>
+    <string name="weather_forecast">Prévisions météo</string>
+
+    <!-- Outils / pages -->
+    <string name="currency_converter">Convertisseur de devises</string>
+    <string name="ai_itinerary">Itinéraire IA</string>
+    <string name="packing_nchecklist">Liste de bagages\nListe de contrôle</string>
+    <string name="offline_nmaps">Cartes\nhors ligne</string>
+    <string name="saved_trips_n_places">Voyages lieux\nenregistrés</string>
+
+    <!-- Météo / prévisions -->
+    <string name="day">Jour</string>
+    <string name="weather">Météo</string>
+    <string name="today">Aujourd’hui</string>
+    <string name="cloudy">Nuageux</string>
+    <string name="paris_france">Paris, France</string>
+    <string name="details">Détails</string>
+    <string name="sunrise">Lever du soleil</string>
+    <string name="precipitation">Précipitations</string>
+    <string name="visibility">Visibilité</string>
+
+
+    <!-- Détails météo -->
+    <string name="clear_view">Vue dégagée</string>
+    <string name="humidity">Humidité</string>
+    <string name="percent_90">90 %</string>
+    <string name="dew_point_is_12">Point de rosée à 12°</string>
+
+    <!-- Renommés depuis des clés illégales -->
+    <string name="temp_17_c">17°C</string>
+    <string name="sunset_time_00_00">Coucher du soleil 00:00</string>
+    <string name="precip_5mm">5mm</string>
+    <string name="dist_12km">12km</string>
+
+    <!-- Favoris / Voyages -->
+    <string name="your">Vos</string>
+    <string name="your_favourites">Vos favoris</string>
+    <string name="keep_track_of_the_spots_you_can_t_wait_to_visit">Gardez la trace des lieux que vous avez hâte de visiter</string>
+    <string name="check_out_all_your_favourites_spots">Découvrez tous vos lieux favoris</string>
+    <string name="trip">Voyage</string>
+    <string name="saved_restaurants">Restaurants enregistrés</string>
+    <string name="saved_attractions">Attractions enregistrées</string>
+    <string name="saved_activities">Activités enregistrées</string>
+
+    <!-- Carte de suggestion IA -->
+    <string name="new_york_city">New York</string>
+    <string name="bright_lights_buzzing_streets_and_endless_adventures">Lumières vives, rues animées et aventures sans fin</string>
+    <string name="read_more">En savoir plus</string>
+
+    <!-- Liste / éléments -->
+    <string name="item_name">Nom de l’élément</string>
+    <string name="interest">Centre d’intérêt</string>
+
+    <!-- Éléments météo -->
+    <string name="mon">Lun</string>
+    <string name="clear_sky">Ciel dégagé</string>
+    <string name="time_09_00">09:00</string>
+    <string name="time_14_00">14:00</string>
+    <string name="temp_25_c">25°C</string>
+
+    <!-- Exemple de planning -->
+    <string name="breakfast_at_cafe_roma">Petit-déjeuner au Café Roma</string>
+    <string name="near_hotel">Près de l’hôtel</string>
+
+    <!-- Carte d’itinéraire -->
+    <string name="dates_01_june_05_june">01 juin – 05 juin</string>
+
+    <!-- Sélecteur de langue -->
+    <string name="english">Anglais</string>
+
+    <!-- Cartes de lieux -->
+    <string name="place_name">Nom du lieu</string>
+    <string name="short_description_of_the_venue_goes_here">Courte description du lieu ici</string>
+    <string name="address_123_rue_something_paris">123 Rue Something, Paris</string>
+    <string name="short_description_from_ai_places">Courte description par IA Places</string>
+    <string name="postcode_75001_paris_france">75001, Paris, France</string>
+
+    <!-- Favoris / voyages -->
+    <string name="plan_a_trip">Planifier un voyage</string>
+    <string name="guide">Guide</string>
+    <string name="trip_image">Image du voyage</string>
+
+    <!-- Renommés depuis des noms illégaux -->
+    <string name="date_01_june">01 juin</string>
+    <string name="date_18_june">18 juin</string>
+
+</resources>

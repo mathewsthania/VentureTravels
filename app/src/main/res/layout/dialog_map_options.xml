@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="340dp"
+    android:layout_height="185dp"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/pink_dialog_background">
+
+    <!-- Title Row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/Title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:fontFamily="@font/poppins_semibold"
+            android:text="Options"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:textColor="@color/pink"/>
+    </LinearLayout>
+
+    <!-- Space -->
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="12dp" />
+
+    <!-- View Map Button -->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnViewDetails"
+        android:layout_width="290dp"
+        android:layout_height="46dp"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/yes_cancel_button_background"
+        android:text="View Map"
+        android:fontFamily="@font/poppins_medium"
+        android:textAllCaps="false"
+        android:layout_gravity="center"
+        android:textColor="@color/pink"
+        android:textSize="16sp" />
+
+    <!-- Delete Button -->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnDelete"
+        android:layout_width="290dp"
+        android:layout_height="46dp"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/yes_cancel_button_background"
+        android:text="Delete"
+        android:fontFamily="@font/poppins_medium"
+        android:textAllCaps="false"
+        android:layout_gravity="center"
+        android:textColor="@color/pink"
+        android:textSize="16sp" />
+
+</LinearLayout>

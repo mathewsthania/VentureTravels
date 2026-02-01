@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="200dp"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_marginEnd="12dp"
+    android:background="@drawable/ai_card_background"
+    android:padding="10dp">
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/ai_item_sample_name"
+        android:textColor="@color/black"
+        android:textSize="15sp"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:fontFamily="@font/poppins_medium" />
+
+    <TextView
+        android:id="@+id/tvReason"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/ai_item_sample_reason"
+        android:textColor="#6A6A6A"
+        android:textSize="12sp"
+        android:maxLines="2"
+        android:ellipsize="end"
+        android:fontFamily="@font/poppins_light"
+        android:paddingTop="2dp" />
+
+    <ImageView
+        android:id="@+id/btnAdd"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_gravity="end"
+        android:layout_marginTop="6dp"
+        android:src="@drawable/add_checklist_item"
+        android:contentDescription="@string/add" />
+</LinearLayout>

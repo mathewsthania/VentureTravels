@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="33dp"
+    android:orientation="horizontal"
+    android:background="@drawable/checklist_ai_suggestion_background">
+
+    <TextView
+        android:id="@+id/tvAIsuggestion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical"
+        android:layout_weight="1"
+        android:fontFamily="@font/poppins_light"
+        android:paddingLeft="25dp"
+        android:text="@string/textView"
+        android:textColor="@color/black"
+        android:textSize="18sp" />
+</LinearLayout>

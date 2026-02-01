@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="light_blue">#ADD8E6</color>
+    <color name="grey_card_colour">#D9D9D9</color>
+
+    <color name="light_blue2">#A8D0F0</color>
+
+    <!--thania-->
+    <color name="light_grey">#E5E5E5</color>
+    <color name="dark_grey">#656565</color>
+    <color name="darker_grey">#2E2E2E</color>
+    <color name="grey">#b9b9b9</color>
+    <color name="light_black">#373737</color>
+    <color name="light_orange">#FFB785</color>
+    <color name="pink">#ff357c</color>
+    <color name="light_pink">#ff508e</color>
+
+    <color name="pink_500">#FF528F</color>
+    <color name="pink_200">#FFC2D8</color>
+
+
+
+
+    <color name="my_light_primary">#484848</color>
+    <color name="notification_color">#FF6B9D</color>
+
+</resources>

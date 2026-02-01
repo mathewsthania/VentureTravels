@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@drawable/forecast_card_background"
+    android:padding="16dp"
+    android:layout_margin="8dp">
+
+    <!-- Day -->
+    <TextView
+        android:id="@+id/tvDay"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:text="@string/mon"
+        android:textColor="@android:color/black"
+        android:textSize="16sp" />
+
+    <!-- Weather Icon -->
+    <ImageView
+        android:id="@+id/imgWeather"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:contentDescription="@string/weather_icon"
+        android:layout_marginBottom="8dp"
+        app:srcCompat="@drawable/sun"/>
+
+    <!-- Max Temp -->
+    <TextView
+        android:id="@+id/tvMaxTemp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="22"
+        android:textSize="16sp"
+        android:textColor="@android:color/black"
+        android:layout_marginBottom="4dp" />
+
+    <!-- Min Temp -->
+    <TextView
+        android:id="@+id/tvMinTemp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="18"
+        android:textColor="@android:color/darker_gray"
+        android:textSize="16sp" />
+
+</LinearLayout>

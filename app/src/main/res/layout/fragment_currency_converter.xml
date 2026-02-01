@@ -1,0 +1,440 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".fragments.Tools.CurrencyConverterFragment">
+
+    <!-- Header row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <ImageView
+            android:id="@+id/imageView11"
+            android:layout_width="40dp"
+            android:layout_height="34dp"
+            android:contentDescription="@string/abc_action_bar_up_description"
+            app:srcCompat="@drawable/pink_arrow_icon" />
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="@string/converter"
+            android:textColor="@color/black"
+            android:textSize="28sp"
+            android:fontFamily="@font/batangas" />
+
+        <!-- right spacer to balance -->
+        <Space
+            android:layout_width="40dp"
+            android:layout_height="1dp" />
+    </LinearLayout>
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="18dp" />
+
+    <!-- Cards container with the swap button overlapping center -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="354dp"
+        android:layout_marginVertical="16dp">
+
+        <!-- Top Card: FROM -->
+        <LinearLayout
+            android:id="@+id/layoutFromCurrency"
+            android:layout_width="match_parent"
+            android:layout_height="166dp"
+            android:layout_gravity="top"
+            android:background="@drawable/currency_converter_card_background"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <!-- Top row: label left, selector right -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:id="@+id/tvSwapCurrency"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/poppins_light"
+                    android:text="@string/swap_currency"
+                    android:textColor="@color/black"
+                    android:textSize="18sp" />
+
+                <LinearLayout
+                    android:layout_width="75dp"
+                    android:layout_height="28dp"
+                    android:background="@drawable/currency_selector_background"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="6dp"
+                    android:gravity="center_vertical">
+
+                    <ImageView
+                        android:id="@+id/ivSelectedFromCurrency"
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        app:srcCompat="@drawable/blue_circle" />
+
+                    <TextView
+                        android:id="@+id/tvSelectedFromCurrency"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="6dp"
+                        android:fontFamily="@font/poppins_light"
+                        android:text="@string/zar"
+                        android:textColor="@color/black"
+                        android:textSize="13sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Amount input -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="38dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/currency_input_amount_background"
+                android:orientation="horizontal"
+                android:paddingHorizontal="8dp"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:id="@+id/tvFromCurrencySymbol"
+                    android:layout_width="40dp"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:text="R"
+                    android:textSize="24sp" />
+
+                <EditText
+                    android:id="@+id/etAmountinput"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/poppins_semibold"
+                    android:gravity="center_vertical"
+                    android:hint="@string/amount"
+                    android:inputType="numberDecimal"
+                    android:textColor="@color/black"
+                    android:textSize="13sp" />
+            </LinearLayout>
+
+            <!-- From currency name -->
+            <TextView
+                android:id="@+id/tvFromCurrencyName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/poppins_light"
+                android:text="@string/south_african_rand"
+                android:textColor="@color/black"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <!-- Bottom Card: TO -->
+        <LinearLayout
+            android:id="@+id/layoutToCurrency"
+            android:layout_width="match_parent"
+            android:layout_height="166dp"
+            android:layout_gravity="bottom"
+            android:background="@drawable/currency_converter_card_background"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <!-- Top row: 'To' left, selector right -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:id="@+id/tvToLabel"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/poppins_light"
+                    android:text="@string/to"
+                    android:textColor="@color/black"
+                    android:textSize="18sp" />
+
+                <LinearLayout
+                    android:layout_width="75dp"
+                    android:layout_height="28dp"
+                    android:background="@drawable/currency_selector_background"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="6dp"
+                    android:gravity="center_vertical">
+
+                    <ImageView
+                        android:id="@+id/ivSelectedToCurrency"
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        app:srcCompat="@drawable/blue_circle" />
+
+                    <TextView
+                        android:id="@+id/tvSelectedToCurrency"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="6dp"
+                        android:fontFamily="@font/poppins_light"
+                        android:text="@string/gbp"
+                        android:textColor="@color/black"
+                        android:textSize="13sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Result display -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="38dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/currency_input_amount_background"
+                android:orientation="horizontal"
+                android:paddingHorizontal="8dp"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:id="@+id/tvToCurrencySymbol"
+                    android:layout_width="40dp"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:text="£"
+                    android:textSize="24sp" />
+
+                <TextView
+                    android:id="@+id/tvResultAmount"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="center_vertical"
+                    android:text="—"
+                    android:textColor="@color/black"
+                    android:textSize="13sp" />
+            </LinearLayout>
+
+            <!-- To currency name -->
+            <TextView
+                android:id="@+id/tvToCurrencyName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/poppins_light"
+                android:text="@string/british_pound"
+                android:textColor="@color/black"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <!-- Overlapping circular swap button in the middle -->
+        <FrameLayout
+            android:id="@+id/btnSwapCurrencies"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_gravity="center"
+            android:background="@drawable/currency_converter_button_background">
+
+            <ImageView
+                android:layout_width="35dp"
+                android:layout_height="28dp"
+                android:layout_gravity="center"
+                android:contentDescription="@string/app_name"
+                android:src="@drawable/arrow_down" />
+        </FrameLayout>
+
+    </FrameLayout>
+
+    <!-- Exchange rate row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/textView23"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:fontFamily="@font/poppins_light"
+            android:text="@string/exchange_rate"
+            android:textColor="@color/black"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/tvExchangeRateValue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/poppins_light"
+            android:text=""
+            android:textColor="@color/black" />
+    </LinearLayout>
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="12dp" />
+
+    <!-- Section title -->
+    <TextView
+        android:id="@+id/textView26"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/poppins_semibold"
+        android:text="@string/common_exchange_rates"
+        android:textColor="#000000"
+        android:textSize="18sp" />
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="20dp" />
+
+    <!-- Common rate row: EUR (€) → USD ($) -->
+    <LinearLayout
+        android:id="@+id/rowEurUsd"
+        android:layout_width="match_parent"
+        android:layout_height="51dp"
+        android:orientation="horizontal"
+        android:background="@drawable/currency_converter_card_background"
+        android:paddingHorizontal="12dp"
+        android:gravity="center_vertical"
+        android:clickable="true"
+        android:focusable="true">
+
+        <TextView
+            android:id="@+id/textView27"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center_horizontal"
+            android:fontFamily="@font/poppins_semibold"
+            android:textColor="#000000"
+            android:text="@string/eur"
+            android:textSize="20sp" />
+
+        <ImageView
+            android:id="@+id/imageView7"
+            android:layout_width="14dp"
+            android:layout_height="27dp"
+            android:rotation="-90"
+            app:srcCompat="@drawable/arrow_down" />
+
+        <TextView
+            android:id="@+id/tvRate1Right"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center_horizontal"
+            android:fontFamily="@font/poppins_semibold"
+            android:textColor="#000000"
+            android:text="@string/usd"
+            android:textSize="20sp" />
+    </LinearLayout>
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="10dp" />
+
+    <!-- Common rate row: USD ($) → JPY (¥) -->
+    <LinearLayout
+        android:id="@+id/rowUsdJpy"
+        android:layout_width="match_parent"
+        android:layout_height="51dp"
+        android:orientation="horizontal"
+        android:background="@drawable/currency_converter_card_background"
+        android:paddingHorizontal="12dp"
+        android:gravity="center_vertical"
+        android:clickable="true"
+        android:focusable="true">
+
+        <TextView
+            android:id="@+id/textView35"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center_horizontal"
+            android:fontFamily="@font/poppins_semibold"
+            android:textColor="#000000"
+            android:text="@string/usd"
+            android:textSize="20sp" />
+
+        <ImageView
+            android:id="@+id/imageView9"
+            android:layout_width="14dp"
+            android:layout_height="27dp"
+            android:rotation="-90"
+            app:srcCompat="@drawable/arrow_down" />
+
+        <TextView
+            android:id="@+id/textView30"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center_horizontal"
+            android:fontFamily="@font/poppins_semibold"
+            android:textColor="#000000"
+            android:text="@string/jpy"
+            android:textSize="20sp" />
+    </LinearLayout>
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="10dp" />
+
+    <!-- Common rate row: GBP (£) → USD ($) -->
+    <LinearLayout
+        android:id="@+id/rowGbpUsd"
+        android:layout_width="match_parent"
+        android:layout_height="51dp"
+        android:orientation="horizontal"
+        android:background="@drawable/currency_converter_card_background"
+        android:paddingHorizontal="12dp"
+        android:gravity="center_vertical"
+        android:clickable="true"
+        android:focusable="true">
+
+        <TextView
+            android:id="@+id/textView31"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center_horizontal"
+            android:fontFamily="@font/poppins_semibold"
+            android:textColor="#000000"
+            android:text="@string/gbp"
+            android:textSize="20sp" />
+
+        <ImageView
+            android:id="@+id/imageView10"
+            android:layout_width="14dp"
+            android:layout_height="27dp"
+            android:rotation="-90"
+            app:srcCompat="@drawable/arrow_down" />
+
+        <TextView
+            android:id="@+id/textView32"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center_horizontal"
+            android:fontFamily="@font/poppins_semibold"
+            android:textColor="#000000"
+            android:text="@string/usd"
+            android:textSize="20sp" />
+    </LinearLayout>
+
+</LinearLayout>

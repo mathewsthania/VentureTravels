@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<locale-config xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- English -->
+    <locale android:name="en" />
+
+    <!-- Afrikaans -->
+    <locale android:name="af" />
+
+    <!-- French -->
+    <locale android:name="fr" />
+
+    <!-- isiZulu -->
+    <locale android:name="zu" />
+
+    <!-- Spanish -->
+    <locale android:name="es" />
+
+    <locale android:name="it" />
+
+    <locale android:name="nl" />
+</locale-config>

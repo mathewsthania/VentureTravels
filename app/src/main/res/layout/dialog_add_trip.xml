@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:foregroundGravity="center_horizontal"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:gravity="center">
+
+    <!-- Dialog box -->
+    <LinearLayout
+        android:id="@+id/dialogContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/pink_dialog_background"
+        android:paddingTop="40dp"
+        android:paddingBottom="20dp"
+        android:paddingHorizontal="24dp"
+        android:gravity="center_horizontal"
+        android:elevation="4dp">
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/titleAddTrip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/add_trip"
+            android:textColor="@color/black"
+            android:textSize="22sp"
+            android:fontFamily="@font/batangas"
+            android:textStyle="bold"
+            android:layout_marginTop="8dp" />
+
+        <!-- Destination Input -->
+        <EditText
+            android:id="@+id/tripDestination"
+            android:layout_width="280dp"
+            android:layout_height="46dp"
+            android:hint="@string/e_g_london_hawaii_fiji"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/search_background_map"
+            android:paddingHorizontal="14dp"
+            android:fontFamily="@font/poppins"
+            android:textColor="@color/black"
+            android:textSize="14sp" />
+
+        <!-- Label for Dates -->
+        <TextView
+            android:id="@+id/tvDatesLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/dates_optional"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:fontFamily="@font/poppins_semibold"
+            android:layout_marginTop="16dp" />
+
+        <!-- Dates Row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="8dp">
+
+            <!-- Start date -->
+            <LinearLayout
+                android:id="@+id/containerStartDate"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="44dp"
+                android:background="@drawable/search_background_map"
+                android:gravity="center_vertical"
+                android:paddingHorizontal="10dp"
+                android:layout_marginEnd="6dp">
+
+                <ImageView
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:layout_marginLeft="7dp"
+                    android:src="@drawable/calendar_icon"
+                    android:contentDescription="@string/start_date" />
+
+                <TextView
+                    android:id="@+id/startDate"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/start_date"
+                    android:layout_marginStart="10dp"
+                    android:textColor="@color/grey"
+                    android:fontFamily="@font/poppins"
+                    android:textSize="13sp" />
+            </LinearLayout>
+
+            <!-- End date -->
+            <LinearLayout
+                android:id="@+id/containerEndDate"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="44dp"
+                android:background="@drawable/search_background_map"
+                android:gravity="center_vertical"
+                android:paddingHorizontal="10dp"
+                android:layout_marginStart="6dp">
+
+                <ImageView
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:layout_marginLeft="7dp"
+                    android:src="@drawable/calendar_icon"
+                    android:contentDescription="@string/end_date" />
+
+                <TextView
+                    android:id="@+id/endDate"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/end_date"
+                    android:layout_marginStart="10dp"
+                    android:textColor="@color/grey"
+                    android:fontFamily="@font/poppins"
+                    android:textSize="13sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Confirm button -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnConfirmTrip"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:text="@string/confirm"
+            android:textAllCaps="false"
+            android:textColor="@color/pink"
+            android:fontFamily="@font/poppins_semibold"
+            android:background="@drawable/yes_cancel_button_background"
+            android:layout_marginTop="20dp" />
+    </LinearLayout>
+
+    <!-- Plus Icon overlay -->
+    <ImageView
+        android:id="@+id/plusIcon"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginTop="-32dp"
+        android:src="@drawable/plus_icon"
+        android:scaleType="fitCenter"
+        android:contentDescription="Add trip"
+        android:elevation="10dp" />
+</FrameLayout>

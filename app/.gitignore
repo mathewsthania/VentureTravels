@@ -1,0 +1,25 @@
+/build
+# Android/Gradle
+      *.apk
+      *.aab
+      .gradle/
+      build/
+      */build/
+
+      # Local config
+      local.properties
+      *.keystore
+      *.jks
+      signing.properties
+
+      # IDE
+      .idea/
+      *.iml
+
+      # OS
+      .DS_Store
+      Thumbs.db
+
+      # Firebase
+      # For Android apps, it's common to COMMIT this:
+      # app/google-services.json

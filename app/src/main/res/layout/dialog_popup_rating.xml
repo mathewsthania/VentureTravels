@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/pink_dialog_background"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/rating_Title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/set_a_rating"
+        android:textColor="@color/black"
+        android:textSize="18sp"
+        android:fontFamily="@font/poppins_semibold"
+        android:layout_gravity="center_horizontal"/>
+
+    <EditText
+        android:id="@+id/rating_amount"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginTop="12dp"
+        android:hint="@string/e_g_4_0"
+        android:fontFamily="@font/poppins"
+        android:background="@drawable/search_background"
+        android:padding="10dp"
+        android:inputType="numberDecimal"
+        android:textSize="14sp" />
+
+</LinearLayout>

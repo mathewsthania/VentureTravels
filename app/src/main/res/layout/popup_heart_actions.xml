@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:padding="20dp"
+    android:background="@android:color/transparent">
+
+    <!-- Plan a Trip button -->
+    <ImageView
+        android:id="@+id/btnPlan"
+        android:layout_width="110dp"
+        android:layout_height="100dp"
+        android:src="@drawable/plan_itinerary_button"
+        android:contentDescription="@string/plan_a_trip"
+        android:padding="8dp"
+        android:clickable="true"
+        android:focusable="true" />
+
+    <!-- Space between -->
+    <Space
+        android:layout_width="15dp"
+        android:layout_height="1dp" />
+
+    <!-- Guide button -->
+    <ImageView
+        android:id="@+id/btnGuide"
+        android:layout_width="110dp"
+        android:layout_height="100dp"
+        android:src="@drawable/guide_nav_bar"
+        android:contentDescription="@string/guide"
+        android:padding="8dp"
+        android:clickable="true"
+        android:focusable="true" />
+</LinearLayout>

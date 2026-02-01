@@ -1,0 +1,473 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <!-- Profile Heading -->
+    <TextView
+        android:id="@+id/profile_heading"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="@string/profile"
+        android:fontFamily="@font/batangas"
+        android:textStyle="bold"
+        android:textColor="@color/light_black"
+        android:textSize="24sp"
+        android:layout_marginBottom="10dp" />
+
+    <!-- Row: Profile picture + right side -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="184dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <!-- Profile Picture -->
+        <ImageView
+            android:id="@+id/profile_image"
+            android:layout_width="200dp"
+            android:layout_height="184dp"
+            android:contentDescription="@string/profile_picture"
+            android:padding="4dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/deafult_profile_icon" />
+
+        <!-- Right side: Name, handle, Edit -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="28dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <!-- Name -->
+            <TextView
+                android:id="@+id/profile_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/poppins_semibold"
+                android:text="@string/john_doe"
+                android:textColor="@color/light_black"
+                android:textSize="24sp" />
+
+            <!-- Username -->
+            <TextView
+                android:id="@+id/profile_username"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:fontFamily="@font/poppins_medium"
+                android:text="@string/profile_username"
+                android:textColor="@color/dark_grey"
+                android:textSize="16sp" />
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="8dp" />
+
+            <!-- Edit Button -->
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btn_edit_profile"
+                android:layout_width="117dp"
+                android:layout_height="34dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/edit_button_background"
+                android:fontFamily="@font/poppins_semibold"
+                android:text="@string/edit"
+                android:textAlignment="center"
+                android:textAllCaps="false"
+                android:textColor="@android:color/white"
+                android:textSize="12sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingTop="16dp">
+
+            <!-- Name Header -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/name"
+                android:layout_marginLeft="20dp"
+                android:fontFamily="@font/poppins_medium"
+                android:textColor="@color/dark_grey"
+                android:textSize="18sp"/>
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="8dp"/>
+
+            <!-- Name field -->
+            <EditText
+                android:id="@+id/input_name"
+                android:layout_width="311dp"
+                android:layout_height="48dp"
+                android:layout_marginRight="12dp"
+                android:layout_gravity="center"
+                android:background="@drawable/edit_text_background"
+                android:enabled="false"
+                android:textColor="@color/black"
+                android:fontFamily="@font/poppins"
+                android:paddingStart="20dp"
+                android:textSize="16sp"
+                android:text="@string/john" />
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="14dp"/>
+
+            <!-- Surname Header -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/surame"
+                android:layout_marginLeft="20dp"
+                android:fontFamily="@font/poppins_medium"
+                android:textColor="@color/dark_grey"
+                android:textSize="18sp"/>
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="8dp"/>
+
+            <!-- Surname field -->
+            <EditText
+                android:id="@+id/input_surname"
+                android:layout_width="311dp"
+                android:layout_height="48dp"
+                android:layout_marginRight="12dp"
+                android:layout_gravity="center"
+                android:background="@drawable/edit_text_background"
+                android:enabled="false"
+                android:textColor="@color/black"
+                android:fontFamily="@font/poppins"
+                android:paddingStart="20dp"
+                android:textSize="16sp"
+                android:text="@string/doe" />
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="14dp"/>
+
+            <!-- Email Header -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/email"
+                android:layout_marginLeft="20dp"
+                android:fontFamily="@font/poppins_medium"
+                android:textColor="@color/dark_grey"
+                android:textSize="18sp"/>
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="8dp"/>
+
+            <!-- Email field -->
+            <EditText
+                android:id="@+id/input_email"
+                android:layout_width="311dp"
+                android:layout_height="48dp"
+                android:layout_marginRight="12dp"
+                android:layout_gravity="center"
+                android:background="@drawable/edit_text_background"
+                android:enabled="false"
+                android:textColor="@color/black"
+                android:fontFamily="@font/poppins"
+                android:paddingStart="20dp"
+                android:textSize="16sp"
+                android:text="@string/johndoe_gmail_com" />
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="14dp"/>
+
+            <!-- Date of Birth Header -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/date_of_birth"
+                android:layout_marginLeft="20dp"
+                android:fontFamily="@font/poppins_medium"
+                android:textColor="@color/dark_grey"
+                android:textSize="18sp"/>
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="8dp"/>
+
+            <!-- Date of Birth field -->
+            <EditText
+                android:id="@+id/input_date_of_birth"
+                android:layout_width="311dp"
+                android:layout_height="48dp"
+                android:layout_marginRight="12dp"
+                android:layout_gravity="center"
+                android:background="@drawable/edit_text_background"
+                android:enabled="false"
+                android:textColor="@color/black"
+                android:fontFamily="@font/poppins"
+                android:paddingStart="20dp"
+                android:textSize="16sp"
+                android:text="@string/dd_mm_yyyy" />
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="14dp"/>
+
+            <!-- Change Password Header -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/change_password"
+                android:layout_marginLeft="20dp"
+                android:fontFamily="@font/poppins_medium"
+                android:textColor="@color/dark_grey"
+                android:textSize="18sp"/>
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="8dp"/>
+
+            <!-- Change Password Field (opens dialog) -->
+            <EditText
+                android:id="@+id/input_change_password"
+                android:layout_width="311dp"
+                android:layout_height="48dp"
+                android:layout_marginRight="12dp"
+                android:layout_gravity="center"
+                android:background="@drawable/edit_text_background"
+                android:enabled="false"
+                android:inputType="textPassword"
+                android:textColor="@color/black"
+                android:fontFamily="@font/poppins"
+                android:paddingStart="20dp"
+                android:textSize="16sp"
+                android:text="@string/text" />
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="14dp"/>
+
+            <!-- Phone Number Header -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/phone_number"
+                android:layout_marginLeft="20dp"
+                android:fontFamily="@font/poppins_medium"
+                android:textColor="@color/dark_grey"
+                android:textSize="18sp"/>
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="8dp"/>
+
+            <!-- Phone Number field -->
+            <EditText
+                android:id="@+id/input_phone_number"
+                android:layout_width="311dp"
+                android:layout_height="48dp"
+                android:layout_marginRight="12dp"
+                android:layout_gravity="center"
+                android:background="@drawable/edit_text_background"
+                android:enabled="false"
+                android:textColor="@color/black"
+                android:fontFamily="@font/poppins"
+                android:paddingStart="20dp"
+                android:textSize="16sp"
+                android:text="@string/sample_za_phone" />
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="14dp"/>
+
+            <!-- Language Header -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/language"
+                android:layout_marginLeft="20dp"
+                android:fontFamily="@font/poppins_medium"
+                android:textColor="@color/dark_grey"
+                android:textSize="18sp"/>
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="8dp"/>
+
+            <!-- Language drop down menu -->
+            <Spinner
+                android:id="@+id/spinner_language"
+                android:layout_width="311dp"
+                android:layout_height="48dp"
+                android:layout_marginRight="12dp"
+                android:layout_gravity="center"
+                android:paddingStart="20dp"
+                android:background="@drawable/edit_text_background"
+                android:entries="@array/language_labels"
+                android:prompt="@string/language" />
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="14dp"/>
+
+            <!-- Notifications Header -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/notifications"
+                android:layout_marginLeft="20dp"
+                android:fontFamily="@font/poppins_medium"
+                android:textColor="@color/dark_grey"
+                android:textSize="18sp"/>
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="8dp"/>
+
+            <!-- Notifications drop down menu -->
+            <Spinner
+                android:id="@+id/spinner_notifications"
+                android:layout_width="311dp"
+                android:layout_height="48dp"
+                android:layout_marginRight="12dp"
+                android:layout_gravity="center"
+                android:paddingStart="20dp"
+                android:background="@drawable/edit_text_background"/>
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="14dp"/>
+
+            <!-- Currency Header -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/currency"
+                android:layout_marginLeft="20dp"
+                android:fontFamily="@font/poppins_medium"
+                android:textColor="@color/dark_grey"
+                android:textSize="18sp"/>
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="8dp"/>
+
+            <!-- Currency drop down menu -->
+            <Spinner
+                android:id="@+id/spinner_currency"
+                android:layout_width="311dp"
+                android:layout_height="48dp"
+                android:layout_marginRight="12dp"
+                android:layout_gravity="center"
+                android:paddingStart="20dp"
+                android:background="@drawable/edit_text_background"/>
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="16dp"/>
+
+            <!-- Weather Header -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/weather_units"
+                android:layout_marginLeft="20dp"
+                android:fontFamily="@font/poppins_medium"
+                android:textColor="@color/dark_grey"
+                android:textSize="18sp"/>
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="8dp"/>
+
+            <!-- Weather Units drop down menu -->
+            <Spinner
+                android:id="@+id/spinner_weather_units"
+                android:layout_width="311dp"
+                android:layout_height="48dp"
+                android:layout_marginRight="12dp"
+                android:layout_gravity="center"
+                android:paddingStart="20dp"
+                android:background="@drawable/edit_text_background"/>
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="16dp"/>
+
+            <!-- Logout + Help -->
+            <LinearLayout
+                android:layout_width="296dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="45dp"
+                android:layout_marginTop="20dp"
+                android:orientation="vertical">
+
+                <!-- Logout -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="32dp"
+                        android:layout_height="32dp"
+                        android:layout_marginRight="20dp"
+                        android:contentDescription="@string/logout"
+                        android:src="@drawable/logout_icon" />
+
+                    <TextView
+                        android:id="@+id/logout"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:fontFamily="@font/poppins_semibold"
+                        android:text="@string/logout"
+                        android:textColor="@color/dark_grey"
+                        android:textSize="18sp" />
+                </LinearLayout>
+
+                <!-- Help -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="32dp"
+                        android:layout_height="32dp"
+                        android:contentDescription="@string/help"
+                        android:src="@drawable/help_icon" />
+
+                    <TextView
+                        android:id="@+id/help"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:fontFamily="@font/poppins_semibold"
+                        android:text="@string/help"
+                        android:textColor="@color/dark_grey"
+                        android:textSize="18sp" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
